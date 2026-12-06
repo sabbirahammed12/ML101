@@ -1,0 +1,8 @@
+id,name,first_frame,last_frame,mean_score,boxes,filled_in
+1,person,30,117,0.929,88,0
+2,person,220,304,0.886,85,0
+3,person,236,310,0.915,75,0
+4,person,431,501,0.886,71,0
+5,person,437,516,0.885,80,0
+6,person,449,513,0.877,65,1
+7,person,633,695,0.918,63,0

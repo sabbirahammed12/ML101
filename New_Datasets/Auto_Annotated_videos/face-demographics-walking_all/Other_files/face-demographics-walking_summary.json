@@ -1,0 +1,50 @@
+{
+  "video": "face-demographics-walking.mp4",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frames": 732,
+  "stopped_early": false,
+  "labels": [
+    "face-demographics-walking"
+  ],
+  "objects": 7,
+  "objects_by_name": {
+    "person": 7
+  },
+  "boxes": 527,
+  "boxes_filled_in": 1,
+  "cvat_keyframes": 117,
+  "clean_up": {
+    "tracker_ids": 7,
+    "after_joining": 7,
+    "riders_merged": 0,
+    "dropped": {
+      "short": 0,
+      "never_sure": 0,
+      "not_moving": 0
+    },
+    "objects": 7
+  },
+  "seconds": 36.7,
+  "frames_per_second": 26.1,
+  "settings": {
+    "detector": "yolo11s.pt",
+    "my_model": null,
+    "only_moving_objects": true,
+    "camera_is_fixed": true,
+    "motion_fallback": true,
+    "separate_labels": false,
+    "max_seconds": null,
+    "gpu": "Tesla T4"
+  },
+  "your_annotation": null,
+  "comparison": null,
+  "warnings": [],
+  "files": {
+    "mot_zip": "face-demographics-walking_MOT1.1.zip",
+    "cvat_zip": "face-demographics-walking_CVAT_video1.1.zip",
+    "training_txt": "face-demographics-walking.txt",
+    "preview": "face-demographics-walking_preview.mp4"
+  }
+}
