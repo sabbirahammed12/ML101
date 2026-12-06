@@ -1,0 +1,50 @@
+{
+  "video": "basketball-1.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 59.94005994005994,
+  "frames": 477,
+  "stopped_early": false,
+  "labels": [
+    "basketball-1"
+  ],
+  "objects": 2,
+  "objects_by_name": {
+    "person": 2
+  },
+  "boxes": 653,
+  "boxes_filled_in": 0,
+  "cvat_keyframes": 60,
+  "clean_up": {
+    "tracker_ids": 15,
+    "after_joining": 12,
+    "riders_merged": 0,
+    "dropped": {
+      "short": 9,
+      "never_sure": 0,
+      "not_moving": 1
+    },
+    "objects": 2
+  },
+  "seconds": 71.6,
+  "frames_per_second": 13.3,
+  "settings": {
+    "detector": "yolo11s.pt",
+    "my_model": null,
+    "only_moving_objects": true,
+    "camera_is_fixed": true,
+    "motion_fallback": true,
+    "separate_labels": false,
+    "max_seconds": null,
+    "gpu": "Tesla T4"
+  },
+  "your_annotation": null,
+  "comparison": null,
+  "warnings": [],
+  "files": {
+    "mot_zip": "basketball-1_MOT1.1.zip",
+    "cvat_zip": "basketball-1_CVAT_video1.1.zip",
+    "training_txt": "basketball-1.txt",
+    "preview": "basketball-1_preview.mp4"
+  }
+}
