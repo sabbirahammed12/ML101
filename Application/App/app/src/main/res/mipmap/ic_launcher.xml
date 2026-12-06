@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7 (older than adaptive icons): the same design on a rounded square -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0E2A47"
+        android:pathData="M26,4H82A22,22 0,0 1,104 26V82A22,22 0,0 1,82 104H26A22,22 0,0 1,4 82V26A22,22 0,0 1,26 4Z" />
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.3"
+        android:scaleY="1.3">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M33,43V33H43M65,33H75V43M75,65V75H65M43,75H33V65"
+            android:strokeWidth="4"
+            android:strokeColor="#00E676"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,41a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+        <path
+            android:fillColor="#1E88E5"
+            android:pathData="M54,45a9,9 0,1 1,0 18a9,9 0,1 1,0 -18z" />
+        <path
+            android:fillColor="#0D47A1"
+            android:pathData="M54,49a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M51,48.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4z" />
+        <path
+            android:fillColor="#FF5252"
+            android:pathData="M69,35.8a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4z" />
+    </group>
+</vector>
