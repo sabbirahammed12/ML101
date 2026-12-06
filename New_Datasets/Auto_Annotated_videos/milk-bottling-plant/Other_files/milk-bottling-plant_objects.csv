@@ -1,0 +1,7 @@
+id,name,first_frame,last_frame,mean_score,boxes,filled_in
+1,bottle,1,188,0.842,188,21
+2,bottle,81,188,0.822,108,1
+3,bottle,95,188,0.82,94,0
+4,bottle,105,145,0.522,41,0
+5,bottle,109,188,0.846,80,0
+6,bottle,118,181,0.828,64,0

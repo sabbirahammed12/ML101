@@ -1,0 +1,52 @@
+{
+  "video": "milk-bottling-plant.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25.0,
+  "frames": 188,
+  "stopped_early": false,
+  "labels": [
+    "milk-bottling-plant"
+  ],
+  "objects": 6,
+  "objects_by_name": {
+    "bottle": 6
+  },
+  "boxes": 575,
+  "boxes_filled_in": 22,
+  "cvat_keyframes": 106,
+  "clean_up": {
+    "tracker_ids": 11,
+    "after_joining": 10,
+    "riders_merged": 0,
+    "dropped": {
+      "short": 3,
+      "never_sure": 0,
+      "not_moving": 1
+    },
+    "objects": 6
+  },
+  "seconds": 36.8,
+  "frames_per_second": 9.5,
+  "settings": {
+    "detector": "yolo11s.pt",
+    "my_model": null,
+    "only_moving_objects": true,
+    "camera_is_fixed": true,
+    "motion_fallback": true,
+    "separate_labels": false,
+    "max_seconds": null,
+    "gpu": "Tesla T4"
+  },
+  "your_annotation": null,
+  "comparison": null,
+  "warnings": [
+    "the background moved in the first 2 s: if the camera itself moves, set CAMERA_IS_FIXED = False"
+  ],
+  "files": {
+    "mot_zip": "milk-bottling-plant_MOT1.1.zip",
+    "cvat_zip": "milk-bottling-plant_CVAT_video1.1.zip",
+    "training_txt": "milk-bottling-plant.txt",
+    "preview": "milk-bottling-plant_preview.mp4"
+  }
+}

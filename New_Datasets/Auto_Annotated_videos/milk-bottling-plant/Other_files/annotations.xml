@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>milk-bottling-plant</name>
+      <size>188</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <start_frame>0</start_frame>
+      <stop_frame>187</stop_frame>
+      <frame_filter></frame_filter>
+      <labels>
+        <label><name>milk-bottling-plant</name><color>#2a78d6</color><type>rectangle</type><attributes></attributes></label>
+      </labels>
+      <original_size><width>1920</width><height>1080</height></original_size>
+    </task>
+    <dumped>2026-12-06 20:06:30</dumped>
+  </meta>
+  <track id="0" label="milk-bottling-plant">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="686.67" ytl="215.88" xbr="941.47" ybr="908.80" z_order="0"></box>
+    <box frame="23" keyframe="1" outside="0" occluded="0" xtl="599.38" ytl="195.71" xbr="897.67" ybr="1034.78" z_order="0"></box>
+    <box frame="37" keyframe="1" outside="0" occluded="0" xtl="575.72" ytl="191.67" xbr="900.81" ybr="1068.17" z_order="0"></box>
+    <box frame="67" keyframe="1" outside="0" occluded="0" xtl="530.50" ytl="259.12" xbr="875.24" ybr="1063.87" z_order="0"></box>
+    <box frame="76" keyframe="1" outside="0" occluded="0" xtl="583.25" ytl="249.33" xbr="928.73" ybr="1063.18" z_order="0"></box>
+    <box frame="100" keyframe="1" outside="0" occluded="0" xtl="836.33" ytl="260.49" xbr="1135.22" ybr="1053.47" z_order="0"></box>
+    <box frame="106" keyframe="1" outside="0" occluded="0" xtl="935.49" ytl="259.58" xbr="1196.02" ybr="1003.27" z_order="0"></box>
+    <box frame="112" keyframe="1" outside="0" occluded="0" xtl="1017.59" ytl="267.52" xbr="1226.96" ybr="1005.54" z_order="0"></box>
+    <box frame="127" keyframe="1" outside="0" occluded="0" xtl="1145.52" ytl="263.05" xbr="1318.04" ybr="851.85" z_order="0"></box>
+    <box frame="130" keyframe="1" outside="0" occluded="0" xtl="1151.37" ytl="255.89" xbr="1329.83" ybr="910.24" z_order="0"></box>
+    <box frame="132" keyframe="1" outside="0" occluded="0" xtl="1147.29" ytl="248.39" xbr="1334.85" ybr="985.75" z_order="0"></box>
+    <box frame="134" keyframe="1" outside="0" occluded="0" xtl="1149.34" ytl="243.12" xbr="1346.62" ybr="973.14" z_order="0"></box>
+    <box frame="138" keyframe="1" outside="0" occluded="0" xtl="1174.27" ytl="243.06" xbr="1387.05" ybr="840.05" z_order="0"></box>
+    <box frame="145" keyframe="1" outside="0" occluded="0" xtl="1220.79" ytl="242.15" xbr="1440.87" ybr="797.54" z_order="0"></box>
+    <box frame="150" keyframe="1" outside="0" occluded="0" xtl="1232.20" ytl="236.60" xbr="1461.67" ybr="961.51" z_order="0"></box>
+    <box frame="154" keyframe="1" outside="0" occluded="0" xtl="1251.43" ytl="226.62" xbr="1488.36" ybr="968.13" z_order="0"></box>
+    <box frame="160" keyframe="1" outside="0" occluded="0" xtl="1311.17" ytl="208.44" xbr="1569.10" ybr="933.02" z_order="0"></box>
+    <box frame="166" keyframe="1" outside="0" occluded="0" xtl="1375.90" ytl="189.97" xbr="1652.94" ybr="794.68" z_order="0"></box>
+    <box frame="168" keyframe="1" outside="0" occluded="0" xtl="1389.57" ytl="185.27" xbr="1671.29" ybr="784.67" z_order="0"></box>
+    <box frame="170" keyframe="1" outside="0" occluded="0" xtl="1404.29" ytl="179.62" xbr="1687.45" ybr="738.95" z_order="0"></box>
+    <box frame="174" keyframe="1" outside="0" occluded="0" xtl="1445.56" ytl="167.66" xbr="1726.58" ybr="681.28" z_order="0"></box>
+    <box frame="177" keyframe="1" outside="0" occluded="0" xtl="1478.71" ytl="158.59" xbr="1760.12" ybr="711.09" z_order="0"></box>
+    <box frame="179" keyframe="1" outside="0" occluded="0" xtl="1501.79" ytl="153.04" xbr="1783.29" ybr="705.69" z_order="0"></box>
+    <box frame="182" keyframe="1" outside="0" occluded="0" xtl="1533.48" ytl="148.47" xbr="1815.36" ybr="656.76" z_order="0"></box>
+    <box frame="187" keyframe="1" outside="0" occluded="0" xtl="1566.69" ytl="148.33" xbr="1850.51" ybr="653.15" z_order="0"></box>
+  </track>
+  <track id="1" label="milk-bottling-plant">
+    <box frame="80" keyframe="1" outside="0" occluded="0" xtl="2.82" ytl="196.66" xbr="402.62" ybr="1065.24" z_order="0"></box>
+    <box frame="83" keyframe="1" outside="0" occluded="0" xtl="2.69" ytl="216.18" xbr="457.61" ybr="1063.35" z_order="0"></box>
+    <box frame="88" keyframe="1" outside="0" occluded="0" xtl="33.94" ytl="238.75" xbr="627.12" ybr="1064.00" z_order="0"></box>
+    <box frame="102" keyframe="1" outside="0" occluded="0" xtl="528.67" ytl="253.60" xbr="959.42" ybr="1069.30" z_order="0"></box>
+    <box frame="107" keyframe="1" outside="0" occluded="0" xtl="673.68" ytl="256.54" xbr="1076.10" ybr="1069.00" z_order="0"></box>
+    <box frame="111" keyframe="1" outside="0" occluded="0" xtl="757.53" ytl="265.82" xbr="1213.59" ybr="1065.91" z_order="0"></box>
+    <box frame="120" keyframe="1" outside="0" occluded="0" xtl="890.43" ytl="278.42" xbr="1288.10" ybr="1018.85" z_order="0"></box>
+    <box frame="129" keyframe="1" outside="0" occluded="0" xtl="919.12" ytl="255.67" xbr="1325.89" ybr="1066.89" z_order="0"></box>
+    <box frame="133" keyframe="1" outside="0" occluded="0" xtl="913.32" ytl="243.74" xbr="1279.86" ybr="1062.22" z_order="0"></box>
+    <box frame="135" keyframe="1" outside="0" occluded="0" xtl="922.69" ytl="242.53" xbr="1240.59" ybr="1033.56" z_order="0"></box>
+    <box frame="139" keyframe="1" outside="0" occluded="0" xtl="952.47" ytl="241.26" xbr="1242.44" ybr="863.53" z_order="0"></box>
+    <box frame="148" keyframe="1" outside="0" occluded="0" xtl="997.49" ytl="234.08" xbr="1264.72" ybr="782.99" z_order="0"></box>
+    <box frame="158" keyframe="1" outside="0" occluded="0" xtl="1049.77" ytl="212.16" xbr="1307.65" ybr="737.96" z_order="0"></box>
+    <box frame="176" keyframe="1" outside="0" occluded="0" xtl="1212.65" ytl="164.17" xbr="1472.85" ybr="683.26" z_order="0"></box>
+    <box frame="180" keyframe="1" outside="0" occluded="0" xtl="1255.79" ytl="153.80" xbr="1519.63" ybr="781.19" z_order="0"></box>
+    <box frame="182" keyframe="1" outside="0" occluded="0" xtl="1277.63" ytl="151.64" xbr="1539.99" ybr="758.98" z_order="0"></box>
+    <box frame="185" keyframe="1" outside="0" occluded="0" xtl="1307.40" ytl="152.42" xbr="1565.78" ybr="665.49" z_order="0"></box>
+    <box frame="187" keyframe="1" outside="0" occluded="0" xtl="1315.99" ytl="153.42" xbr="1573.59" ybr="655.74" z_order="0"></box>
+  </track>
+  <track id="2" label="milk-bottling-plant">
+    <box frame="94" keyframe="1" outside="0" occluded="0" xtl="3.70" ytl="237.19" xbr="343.55" ybr="1063.51" z_order="0"></box>
+    <box frame="97" keyframe="1" outside="0" occluded="0" xtl="3.87" ytl="235.08" xbr="415.55" ybr="1062.47" z_order="0"></box>
+    <box frame="101" keyframe="1" outside="0" occluded="0" xtl="16.15" ytl="232.33" xbr="550.32" ybr="1062.61" z_order="0"></box>
+    <box frame="104" keyframe="1" outside="0" occluded="0" xtl="99.81" ytl="232.76" xbr="644.46" ybr="1063.83" z_order="0"></box>
+    <box frame="110" keyframe="1" outside="0" occluded="0" xtl="323.19" ytl="248.90" xbr="784.31" ybr="1067.04" z_order="0"></box>
+    <box frame="118" keyframe="1" outside="0" occluded="0" xtl="514.91" ytl="271.19" xbr="899.74" ybr="1055.29" z_order="0"></box>
+    <box frame="124" keyframe="1" outside="0" occluded="0" xtl="579.73" ytl="265.39" xbr="933.79" ybr="1022.81" z_order="0"></box>
+    <box frame="128" keyframe="1" outside="0" occluded="0" xtl="588.47" ytl="251.60" xbr="929.80" ybr="1035.94" z_order="0"></box>
+    <box frame="131" keyframe="1" outside="0" occluded="0" xtl="586.54" ytl="239.74" xbr="918.90" ybr="983.15" z_order="0"></box>
+    <box frame="135" keyframe="1" outside="0" occluded="0" xtl="603.84" ytl="234.85" xbr="926.31" ybr="906.16" z_order="0"></box>
+    <box frame="139" keyframe="1" outside="0" occluded="0" xtl="646.95" ytl="237.13" xbr="953.31" ybr="875.27" z_order="0"></box>
+    <box frame="142" keyframe="1" outside="0" occluded="0" xtl="679.62" ytl="237.97" xbr="975.48" ybr="890.52" z_order="0"></box>
+    <box frame="144" keyframe="1" outside="0" occluded="0" xtl="695.54" ytl="236.56" xbr="985.83" ybr="881.02" z_order="0"></box>
+    <box frame="147" keyframe="1" outside="0" occluded="0" xtl="713.75" ytl="231.23" xbr="994.47" ybr="824.36" z_order="0"></box>
+    <box frame="149" keyframe="1" outside="0" occluded="0" xtl="723.58" ytl="228.35" xbr="998.56" ybr="812.66" z_order="0"></box>
+    <box frame="154" keyframe="1" outside="0" occluded="0" xtl="748.20" ytl="222.69" xbr="1016.72" ybr="975.75" z_order="0"></box>
+    <box frame="160" keyframe="1" outside="0" occluded="0" xtl="810.06" ytl="204.65" xbr="1070.21" ybr="958.39" z_order="0"></box>
+    <box frame="179" keyframe="1" outside="0" occluded="0" xtl="998.01" ytl="155.51" xbr="1248.17" ybr="874.00" z_order="0"></box>
+    <box frame="187" keyframe="1" outside="0" occluded="0" xtl="1073.74" ytl="153.61" xbr="1318.55" ybr="853.29" z_order="0"></box>
+  </track>
+  <track id="3" label="milk-bottling-plant">
+    <box frame="104" keyframe="1" outside="0" occluded="0" xtl="1346.77" ytl="273.63" xbr="1504.51" ybr="723.61" z_order="0"></box>
+    <box frame="106" keyframe="1" outside="0" occluded="0" xtl="1368.90" ytl="274.07" xbr="1532.11" ybr="723.37" z_order="0"></box>
+    <box frame="110" keyframe="1" outside="0" occluded="0" xtl="1468.92" ytl="272.47" xbr="1634.14" ybr="727.34" z_order="0"></box>
+    <box frame="117" keyframe="1" outside="0" occluded="0" xtl="1576.21" ytl="273.92" xbr="1759.75" ybr="721.42" z_order="0"></box>
+    <box frame="121" keyframe="1" outside="0" occluded="0" xtl="1631.22" ytl="273.31" xbr="1812.73" ybr="748.72" z_order="0"></box>
+    <box frame="125" keyframe="1" outside="0" occluded="0" xtl="1677.48" ytl="271.08" xbr="1857.21" ybr="705.75" z_order="0"></box>
+    <box frame="130" keyframe="1" outside="0" occluded="0" xtl="1727.26" ytl="260.00" xbr="1903.38" ybr="719.91" z_order="0"></box>
+    <box frame="133" keyframe="1" outside="0" occluded="0" xtl="1752.38" ytl="253.50" xbr="1919.58" ybr="771.86" z_order="0"></box>
+    <box frame="135" keyframe="1" outside="0" occluded="0" xtl="1770.04" ytl="251.86" xbr="1920.00" ybr="798.79" z_order="0"></box>
+    <box frame="136" keyframe="1" outside="0" occluded="0" xtl="1777.19" ytl="252.11" xbr="1920.00" ybr="796.34" z_order="0"></box>
+    <box frame="139" keyframe="1" outside="0" occluded="0" xtl="1798.62" ytl="253.85" xbr="1920.00" ybr="723.48" z_order="0"></box>
+    <box frame="141" keyframe="1" outside="0" occluded="0" xtl="1817.53" ytl="256.92" xbr="1920.00" ybr="696.71" z_order="0"></box>
+    <box frame="144" keyframe="1" outside="0" occluded="0" xtl="1838.81" ytl="261.46" xbr="1920.00" ybr="718.20" z_order="0"></box>
+    <box frame="145" keyframe="1" outside="1" occluded="0" xtl="1838.81" ytl="261.46" xbr="1920.00" ybr="718.20" z_order="0"></box>
+  </track>
+  <track id="4" label="milk-bottling-plant">
+    <box frame="108" keyframe="1" outside="0" occluded="0" xtl="5.11" ytl="258.29" xbr="321.68" ybr="1064.16" z_order="0"></box>
+    <box frame="111" keyframe="1" outside="0" occluded="0" xtl="3.10" ytl="263.99" xbr="379.47" ybr="1065.38" z_order="0"></box>
+    <box frame="115" keyframe="1" outside="0" occluded="0" xtl="27.07" ytl="275.08" xbr="481.82" ybr="1067.30" z_order="0"></box>
+    <box frame="122" keyframe="1" outside="0" occluded="0" xtl="178.44" ytl="278.33" xbr="582.78" ybr="1064.12" z_order="0"></box>
+    <box frame="130" keyframe="1" outside="0" occluded="0" xtl="243.34" ytl="249.76" xbr="603.84" ybr="1029.45" z_order="0"></box>
+    <box frame="134" keyframe="1" outside="0" occluded="0" xtl="268.38" ytl="242.47" xbr="612.36" ybr="994.15" z_order="0"></box>
+    <box frame="137" keyframe="1" outside="0" occluded="0" xtl="302.74" ytl="242.49" xbr="636.56" ybr="929.88" z_order="0"></box>
+    <box frame="140" keyframe="1" outside="0" occluded="0" xtl="349.12" ytl="243.22" xbr="670.04" ybr="987.36" z_order="0"></box>
+    <box frame="142" keyframe="1" outside="0" occluded="0" xtl="380.70" ytl="243.88" xbr="692.29" ybr="1025.80" z_order="0"></box>
+    <box frame="147" keyframe="1" outside="0" occluded="0" xtl="431.70" ytl="239.30" xbr="719.95" ybr="894.46" z_order="0"></box>
+    <box frame="151" keyframe="1" outside="0" occluded="0" xtl="462.45" ytl="235.89" xbr="738.49" ybr="969.70" z_order="0"></box>
+    <box frame="152" keyframe="1" outside="0" occluded="0" xtl="470.11" ytl="233.81" xbr="744.38" ybr="1004.70" z_order="0"></box>
+    <box frame="162" keyframe="1" outside="0" occluded="0" xtl="578.50" ytl="205.34" xbr="839.09" ybr="954.16" z_order="0"></box>
+    <box frame="177" keyframe="1" outside="0" occluded="0" xtl="702.36" ytl="165.81" xbr="945.02" ybr="881.29" z_order="0"></box>
+    <box frame="187" keyframe="1" outside="0" occluded="0" xtl="713.09" ytl="161.37" xbr="944.69" ybr="850.17" z_order="0"></box>
+  </track>
+  <track id="5" label="milk-bottling-plant">
+    <box frame="117" keyframe="1" outside="0" occluded="0" xtl="4.57" ytl="454.94" xbr="139.18" ybr="1073.65" z_order="0"></box>
+    <box frame="122" keyframe="1" outside="0" occluded="0" xtl="2.91" ytl="285.33" xbr="217.43" ybr="1068.39" z_order="0"></box>
+    <box frame="130" keyframe="1" outside="0" occluded="0" xtl="0.00" ytl="241.54" xbr="275.73" ybr="1042.74" z_order="0"></box>
+    <box frame="133" keyframe="1" outside="0" occluded="0" xtl="0.00" ytl="235.44" xbr="288.03" ybr="990.97" z_order="0"></box>
+    <box frame="135" keyframe="1" outside="0" occluded="0" xtl="1.78" ytl="234.89" xbr="299.25" ybr="924.87" z_order="0"></box>
+    <box frame="137" keyframe="1" outside="0" occluded="0" xtl="2.34" ytl="236.70" xbr="316.19" ybr="947.98" z_order="0"></box>
+    <box frame="140" keyframe="1" outside="0" occluded="0" xtl="3.29" ytl="240.43" xbr="341.46" ybr="1051.77" z_order="0"></box>
+    <box frame="141" keyframe="1" outside="0" occluded="0" xtl="3.98" ytl="240.90" xbr="346.24" ybr="1066.18" z_order="0"></box>
+    <box frame="143" keyframe="1" outside="0" occluded="0" xtl="4.43" ytl="240.83" xbr="344.49" ybr="1016.03" z_order="0"></box>
+    <box frame="146" keyframe="1" outside="0" occluded="0" xtl="6.43" ytl="237.37" xbr="330.87" ybr="882.54" z_order="0"></box>
+    <box frame="151" keyframe="1" outside="0" occluded="0" xtl="11.39" ytl="231.92" xbr="320.98" ybr="891.57" z_order="0"></box>
+    <box frame="152" keyframe="1" outside="0" occluded="0" xtl="9.22" ytl="230.56" xbr="316.12" ybr="860.05" z_order="0"></box>
+    <box frame="155" keyframe="1" outside="0" occluded="0" xtl="3.66" ytl="223.95" xbr="307.58" ybr="903.35" z_order="0"></box>
+    <box frame="157" keyframe="1" outside="0" occluded="0" xtl="3.80" ytl="210.22" xbr="299.35" ybr="900.39" z_order="0"></box>
+    <box frame="160" keyframe="1" outside="0" occluded="0" xtl="3.63" ytl="198.52" xbr="279.91" ybr="811.81" z_order="0"></box>
+    <box frame="180" keyframe="1" outside="0" occluded="0" xtl="0.00" ytl="167.02" xbr="133.17" ybr="730.55" z_order="0"></box>
+    <box frame="181" keyframe="1" outside="1" occluded="0" xtl="0.00" ytl="167.02" xbr="133.17" ybr="730.55" z_order="0"></box>
+  </track>
+</annotations>
