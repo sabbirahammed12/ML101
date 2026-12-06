@@ -1,0 +1,9 @@
+id,name,first_frame,last_frame,mean_score,boxes,filled_in
+1,person,1,353,0.871,353,0
+2,person,1,104,0.62,104,24
+3,person,9,353,0.739,345,22
+4,skis,26,64,0.588,39,6
+5,skis,109,144,0.577,36,5
+6,skis,172,213,0.533,42,10
+7,skis,228,271,0.548,44,13
+8,skis,280,353,0.602,74,9
