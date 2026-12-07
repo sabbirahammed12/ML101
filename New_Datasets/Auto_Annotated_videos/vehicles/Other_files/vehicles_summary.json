@@ -1,0 +1,51 @@
+{
+  "video": "vehicles.mp4",
+  "width": 3840,
+  "height": 2160,
+  "fps": 25.0,
+  "frames": 538,
+  "stopped_early": false,
+  "labels": [
+    "vehicles"
+  ],
+  "objects": 10,
+  "objects_by_name": {
+    "car": 8,
+    "truck": 2
+  },
+  "boxes": 2114,
+  "boxes_filled_in": 177,
+  "cvat_keyframes": 287,
+  "clean_up": {
+    "tracker_ids": 12,
+    "after_joining": 11,
+    "riders_merged": 0,
+    "dropped": {
+      "short": 1,
+      "never_sure": 0,
+      "not_moving": 0
+    },
+    "objects": 10
+  },
+  "seconds": 429.4,
+  "frames_per_second": 2.1,
+  "settings": {
+    "detector": "yolo11s.pt",
+    "my_model": null,
+    "only_moving_objects": true,
+    "camera_is_fixed": true,
+    "motion_fallback": true,
+    "separate_labels": false,
+    "max_seconds": null,
+    "gpu": null
+  },
+  "your_annotation": null,
+  "comparison": null,
+  "warnings": [],
+  "files": {
+    "mot_zip": "vehicles_MOT1.1.zip",
+    "cvat_zip": "vehicles_CVAT_video1.1.zip",
+    "training_txt": "vehicles.txt",
+    "preview": "vehicles_preview.mp4"
+  }
+}
