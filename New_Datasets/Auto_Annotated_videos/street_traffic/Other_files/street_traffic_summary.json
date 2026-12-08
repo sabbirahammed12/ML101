@@ -1,0 +1,51 @@
+{
+  "video": "street_traffic.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25.0,
+  "frames": 349,
+  "stopped_early": false,
+  "labels": [
+    "street_traffic"
+  ],
+  "objects": 18,
+  "objects_by_name": {
+    "person": 13,
+    "car": 5
+  },
+  "boxes": 3299,
+  "boxes_filled_in": 494,
+  "cvat_keyframes": 457,
+  "clean_up": {
+    "tracker_ids": 68,
+    "after_joining": 47,
+    "riders_merged": 0,
+    "dropped": {
+      "short": 14,
+      "never_sure": 2,
+      "not_moving": 13
+    },
+    "objects": 18
+  },
+  "seconds": 55.3,
+  "frames_per_second": 11.5,
+  "settings": {
+    "detector": "yolo11s.pt",
+    "my_model": null,
+    "only_moving_objects": true,
+    "camera_is_fixed": true,
+    "motion_fallback": true,
+    "separate_labels": false,
+    "max_seconds": null,
+    "gpu": "Tesla T4"
+  },
+  "your_annotation": null,
+  "comparison": null,
+  "warnings": [],
+  "files": {
+    "mot_zip": "street_traffic_MOT1.1.zip",
+    "cvat_zip": "street_traffic_CVAT_video1.1.zip",
+    "training_txt": "street_traffic.txt",
+    "preview": "street_traffic_preview.mp4"
+  }
+}
