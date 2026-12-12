@@ -160,6 +160,11 @@ def show(name, r):
     print("   missed %d | false alarms %d | ID switches %d"
           % (r["missed"], r["false_alarms"], r["id_switches"]))
     print("   MOTA %.3f | IDF1 %.3f" % (r["mota"], r["idf1"]))
+    # Detection-only score: how good the boxes are, ignoring IDs completely.
+    # IDF1 can never be higher than this, so the gap between the two shows
+    # how much is lost to ID mistakes rather than to missed/extra boxes.
+    det_f1 = 2.0 * r["hits"] / max(2 * r["hits"] + r["false_alarms"] + r["missed"], 1)
+    print("   detection-only F1 %.3f  (IDF1 can never beat this)" % det_f1)
 
 
 def self_test():
