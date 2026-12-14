@@ -20,33 +20,12 @@ import os
 import sys
 
 from geometry import box_point, point_in_polygon, crossed_line
+from config import VIDEOS      # lines and zones live in events/config.py
 
 # ---- settings (you can change these) ----
 LINE_MARGIN = 6          # pixels: ignore points this close to a line (jitter)
-ZONE_STABLE_FRAMES = 3   # frames in a row needed before we believe "inside/outside"
-DWELL_SECONDS = 1.5      # staying in a zone this long raises a dwell alert
-
-# ---- where the lines and zones are, for each video ----
-# Lines: a and b are the two end points (x, y in pixels). "plus" and "minus"
-# are the names of the two sides: "plus" is the side you end up on when
-# side_of_line gives +1 (see geometry.py), "minus" the other side.
-# For a line drawn from TOP (a) to BOTTOM (b): plus = left side, minus = right side.
-VIDEOS = {
-    "street": {
-        "gt": "Dataset/gt_files/street-pedestrian_gt.txt",
-        "fps": 25.0,
-        "point": "bottom",
-        "lines": [
-            {"name": "gate", "a": (420, 150), "b": (420, 500),
-             "plus": "to the left", "minus": "to the right"},
-        ],
-        "zones": [
-            {"name": "lamp area",
-             "polygon": [(330, 200), (560, 200), (560, 340), (330, 340)]},
-        ],
-    },
-}
-
+ZONE_STABLE_FRAMES = 3   # default: frames in a row needed before we believe "inside/outside"
+DWELL_SECONDS = 1.5      # default: staying in a zone this long raises a dwell alert
 
 def read_mot(path):
     """Read a MOT file. Returns {frame: [(id, x, y, w, h), ...]}."""
@@ -72,9 +51,12 @@ def distance_to_line(point, a, b):
     return abs(cross) / length
 
 
-def find_events(frames, config, dwell_seconds=DWELL_SECONDS):
+def find_events(frames, config, dwell_seconds=None):
     """Go through every frame and every object and collect the events."""
     fps = config["fps"]
+    if dwell_seconds is None:
+        dwell_seconds = config.get("dwell_seconds", DWELL_SECONDS)
+    stable_frames = config.get("stable_frames", ZONE_STABLE_FRAMES)
     events = []
 
     def add(frame, obj_id, kind, name, detail):
@@ -116,7 +98,7 @@ def find_events(frames, config, dwell_seconds=DWELL_SECONDS):
                     if st["streak"] == 0:
                         st["streak_start"] = frame      # first frame that disagrees
                     st["streak"] += 1
-                    if st["streak"] >= ZONE_STABLE_FRAMES:
+                    if st["streak"] >= stable_frames:
                         st["inside"] = inside_now
                         st["streak"] = 0
                         if inside_now:
