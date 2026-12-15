@@ -47,4 +47,20 @@ VIDEOS = {
              "polygon": [(300, 90), (560, 90), (560, 240), (300, 240)]},
         ],
     },
+    "pbc": {
+        "video": "videos/person-bicycle-car-detection.mp4",
+        "gt": "Dataset/gt_files/person-bicycle-car-detection_gt.txt",
+        "fps": 12.0,
+        "point": "bottom",
+        "stable_frames": 3,
+        "dwell_seconds": 2.0,
+        "lines": [
+            {"name": "mid field", "a": (0, 300), "b": (768, 300),
+             "plus": "toward camera", "minus": "away from camera"},
+        ],
+        "zones": [
+            {"name": "far lane",
+             "polygon": [(400, 0), (768, 0), (768, 150), (400, 150)]},
+        ],
+    },
 }
