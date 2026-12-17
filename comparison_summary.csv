@@ -1,3 +1,0 @@
-rank,Detector,Tracker,HOTA,MOTA,IDF1,ID switches,My boxes found %,Auto boxes correct %,My objects found,Extra objects,FPS
-1,YOLO12,OC-SORT,61.5,31.5,65.0,5,87.4,61.1,23 of 24,11,22.9
-2,YOLO12,ByteTrack,56.0,30.2,65.9,9,85.4,60.8,22 of 24,11,24.1
