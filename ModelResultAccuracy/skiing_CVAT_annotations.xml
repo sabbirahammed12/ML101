@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>0</id>
+      <name>skiing</name>
+      <size>250</size>
+      <mode>interpolation</mode>
+      <overlap>5</overlap>
+      <bugtracker />
+      <created>2026-12-17 05:41:52.410081+00:00</created>
+      <updated>2026-12-17 05:41:52.410081+00:00</updated>
+      <subset>Default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>249</stop_frame>
+      <frame_filter />
+      <labels>
+        <label>
+          <name>skiing</name>
+          <color>#c06060</color>
+          <type>any</type>
+          <attributes />
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>0</id>
+          <start>0</start>
+          <stop>249</stop>
+          <url />
+        </segment>
+      </segments>
+      <owner />
+      <assignee />
+      <original_size>
+        <width>1920</width>
+        <height>1080</height>
+      </original_size>
+    </task>
+    <dumped>2026-12-17 05:41:52.410081+00:00</dumped>
+  </meta>
+  <track id="0" label="skiing" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="988.80" ytl="515.90" xbr="1171.20" ybr="826.30" z_order="0" />
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="973.10" ytl="515.10" xbr="1155.80" ybr="819.50" z_order="0" />
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="960.10" ytl="513.50" xbr="1143.60" ybr="813.70" z_order="0" />
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="928.90" ytl="507.95" xbr="1113.20" ybr="798.30" z_order="0" />
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="890.20" ytl="497.50" xbr="1075.00" ybr="784.90" z_order="0" />
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="844.70" ytl="483.70" xbr="1030.90" ybr="772.90" z_order="0" />
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="795.10" ytl="468.55" xbr="983.30" ybr="764.30" z_order="0" />
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="747.20" ytl="449.85" xbr="933.40" ybr="747.60" z_order="0" />
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="724.50" ytl="439.25" xbr="907.50" ybr="736.60" z_order="0" />
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="680.30" ytl="415.30" xbr="855.70" ybr="707.40" z_order="0" />
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="631.00" ytl="393.25" xbr="803.80" ybr="681.80" z_order="0" />
+    <box frame="20" outside="0" occluded="0" keyframe="1" xtl="578.10" ytl="374.80" xbr="756.30" ybr="657.90" z_order="0" />
+    <box frame="22" outside="0" occluded="0" keyframe="1" xtl="528.85" ytl="357.20" xbr="717.00" ybr="636.10" z_order="0" />
+    <box frame="24" outside="0" occluded="0" keyframe="1" xtl="485.25" ytl="351.50" xbr="684.60" ybr="616.80" z_order="0" />
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="468.70" ytl="351.20" xbr="669.60" ybr="609.10" z_order="0" />
+    <box frame="26" outside="0" occluded="0" keyframe="1" xtl="452.65" ytl="354.10" xbr="655.40" ybr="600.80" z_order="0" />
+    <box frame="28" outside="0" occluded="0" keyframe="1" xtl="431.95" ytl="359.10" xbr="631.00" ybr="588.40" z_order="0" />
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="424.65" ytl="360.40" xbr="621.00" ybr="583.90" z_order="0" />
+    <box frame="31" outside="0" occluded="0" keyframe="1" xtl="417.80" ytl="362.20" xbr="605.50" ybr="576.70" z_order="0" />
+    <box frame="33" outside="0" occluded="0" keyframe="1" xtl="416.30" ytl="362.90" xbr="596.90" ybr="576.10" z_order="0" />
+    <box frame="34" outside="0" occluded="0" keyframe="1" xtl="418.90" ytl="362.60" xbr="595.00" ybr="576.60" z_order="0" />
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="420.90" ytl="362.40" xbr="594.70" ybr="578.10" z_order="0" />
+    <box frame="37" outside="0" occluded="0" keyframe="1" xtl="426.20" ytl="362.20" xbr="599.50" ybr="580.40" z_order="0" />
+    <box frame="39" outside="0" occluded="0" keyframe="1" xtl="434.10" ytl="362.40" xbr="609.00" ybr="582.50" z_order="0" />
+    <box frame="41" outside="0" occluded="0" keyframe="1" xtl="450.00" ytl="364.30" xbr="622.60" ybr="587.60" z_order="0" />
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="473.55" ytl="366.70" xbr="640.40" ybr="595.00" z_order="0" />
+    <box frame="44" outside="0" occluded="0" keyframe="1" xtl="488.15" ytl="367.90" xbr="652.00" ybr="599.40" z_order="0" />
+    <box frame="46" outside="0" occluded="0" keyframe="1" xtl="516.85" ytl="369.30" xbr="680.70" ybr="611.60" z_order="0" />
+    <box frame="47" outside="0" occluded="0" keyframe="1" xtl="534.25" ytl="369.80" xbr="698.10" ybr="620.00" z_order="0" />
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="550.10" ytl="370.20" xbr="717.30" ybr="626.60" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="566.30" ytl="371.05" xbr="737.90" ybr="636.50" z_order="0" />
+    <box frame="50" outside="0" occluded="0" keyframe="1" xtl="584.70" ytl="371.85" xbr="761.10" ybr="645.90" z_order="0" />
+    <box frame="51" outside="0" occluded="0" keyframe="1" xtl="604.60" ytl="373.35" xbr="789.20" ybr="658.80" z_order="0" />
+    <box frame="52" outside="0" occluded="0" keyframe="1" xtl="623.90" ytl="375.75" xbr="813.30" ybr="671.20" z_order="0" />
+    <box frame="54" outside="0" occluded="0" keyframe="1" xtl="673.50" ytl="384.10" xbr="863.10" ybr="697.30" z_order="0" />
+    <box frame="55" outside="0" occluded="0" keyframe="1" xtl="698.50" ytl="390.70" xbr="886.90" ybr="710.70" z_order="0" />
+    <box frame="56" outside="0" occluded="0" keyframe="1" xtl="724.30" ytl="398.35" xbr="906.30" ybr="723.40" z_order="0" />
+    <box frame="58" outside="0" occluded="0" keyframe="1" xtl="772.80" ytl="416.55" xbr="951.20" ybr="749.80" z_order="0" />
+    <box frame="60" outside="0" occluded="0" keyframe="1" xtl="811.50" ytl="435.10" xbr="991.10" ybr="775.60" z_order="0" />
+    <box frame="62" outside="0" occluded="0" keyframe="1" xtl="845.50" ytl="453.95" xbr="1027.10" ybr="800.20" z_order="0" />
+    <box frame="63" outside="0" occluded="0" keyframe="1" xtl="861.50" ytl="462.70" xbr="1044.30" ybr="810.80" z_order="0" />
+    <box frame="65" outside="0" occluded="0" keyframe="1" xtl="889.20" ytl="480.00" xbr="1075.20" ybr="825.70" z_order="0" />
+    <box frame="66" outside="0" occluded="0" keyframe="1" xtl="900.00" ytl="487.40" xbr="1087.80" ybr="830.10" z_order="0" />
+    <box frame="67" outside="0" occluded="0" keyframe="1" xtl="907.00" ytl="493.50" xbr="1097.20" ybr="832.00" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="911.20" ytl="498.25" xbr="1103.80" ybr="833.10" z_order="0" />
+    <box frame="69" outside="0" occluded="0" keyframe="1" xtl="911.80" ytl="501.50" xbr="1107.80" ybr="833.90" z_order="0" />
+    <box frame="70" outside="0" occluded="0" keyframe="1" xtl="909.60" ytl="503.00" xbr="1110.80" ybr="834.20" z_order="0" />
+    <box frame="71" outside="0" occluded="0" keyframe="1" xtl="905.20" ytl="503.75" xbr="1109.40" ybr="833.80" z_order="0" />
+    <box frame="73" outside="0" occluded="0" keyframe="1" xtl="892.20" ytl="504.00" xbr="1100.20" ybr="830.80" z_order="0" />
+    <box frame="76" outside="0" occluded="0" keyframe="1" xtl="862.40" ytl="507.25" xbr="1070.00" ybr="827.00" z_order="0" />
+    <box frame="77" outside="0" occluded="0" keyframe="1" xtl="848.80" ytl="508.80" xbr="1056.40" ybr="824.20" z_order="0" />
+    <box frame="78" outside="0" occluded="0" keyframe="1" xtl="832.80" ytl="510.20" xbr="1039.40" ybr="821.80" z_order="0" />
+    <box frame="79" outside="0" occluded="0" keyframe="1" xtl="814.40" ytl="511.00" xbr="1021.40" ybr="818.20" z_order="0" />
+    <box frame="80" outside="0" occluded="0" keyframe="1" xtl="793.40" ytl="511.00" xbr="999.60" ybr="813.80" z_order="0" />
+    <box frame="81" outside="0" occluded="0" keyframe="1" xtl="770.20" ytl="510.20" xbr="973.40" ybr="807.60" z_order="0" />
+    <box frame="83" outside="0" occluded="0" keyframe="1" xtl="716.60" ytl="505.50" xbr="921.00" ybr="799.10" z_order="0" />
+    <box frame="84" outside="0" occluded="0" keyframe="1" xtl="686.50" ytl="500.65" xbr="891.70" ybr="793.90" z_order="0" />
+    <box frame="86" outside="0" occluded="0" keyframe="1" xtl="619.20" ytl="486.20" xbr="833.00" ybr="782.40" z_order="0" />
+    <box frame="87" outside="0" occluded="0" keyframe="1" xtl="583.05" ytl="476.60" xbr="801.20" ybr="775.60" z_order="0" />
+    <box frame="89" outside="0" occluded="0" keyframe="1" xtl="507.40" ytl="452.65" xbr="736.50" ybr="760.20" z_order="0" />
+    <box frame="91" outside="0" occluded="0" keyframe="1" xtl="429.25" ytl="423.30" xbr="669.30" ybr="741.70" z_order="0" />
+    <box frame="94" outside="0" occluded="0" keyframe="1" xtl="314.08" ytl="371.60" xbr="569.90" ybr="706.80" z_order="0" />
+    <box frame="95" outside="0" occluded="0" keyframe="1" xtl="278.23" ytl="353.35" xbr="538.50" ybr="692.70" z_order="0" />
+    <box frame="96" outside="0" occluded="0" keyframe="1" xtl="246.70" ytl="335.00" xbr="508.60" ybr="677.50" z_order="0" />
+    <box frame="97" outside="0" occluded="0" keyframe="1" xtl="218.50" ytl="317.20" xbr="480.90" ybr="661.30" z_order="0" />
+    <box frame="98" outside="0" occluded="0" keyframe="1" xtl="194.57" ytl="300.55" xbr="455.80" ybr="644.30" z_order="0" />
+    <box frame="99" outside="0" occluded="0" keyframe="1" xtl="176.00" ytl="285.00" xbr="432.45" ybr="627.80" z_order="0" />
+    <box frame="100" outside="0" occluded="0" keyframe="1" xtl="162.30" ytl="271.68" xbr="413.15" ybr="613.00" z_order="0" />
+    <box frame="101" outside="0" occluded="0" keyframe="1" xtl="149.72" ytl="259.80" xbr="397.20" ybr="598.30" z_order="0" />
+    <box frame="102" outside="0" occluded="0" keyframe="1" xtl="140.62" ytl="249.90" xbr="385.25" ybr="585.10" z_order="0" />
+    <box frame="103" outside="0" occluded="0" keyframe="1" xtl="133.14" ytl="242.98" xbr="378.05" ybr="573.10" z_order="0" />
+    <box frame="104" outside="0" occluded="0" keyframe="1" xtl="128.43" ytl="239.05" xbr="375.35" ybr="560.40" z_order="0" />
+    <box frame="105" outside="0" occluded="0" keyframe="1" xtl="125.17" ytl="237.90" xbr="376.00" ybr="549.00" z_order="0" />
+    <box frame="107" outside="0" occluded="0" keyframe="1" xtl="131.47" ytl="244.08" xbr="385.00" ybr="531.80" z_order="0" />
+    <box frame="108" outside="0" occluded="0" keyframe="1" xtl="139.36" ytl="250.40" xbr="391.60" ybr="525.80" z_order="0" />
+    <box frame="109" outside="0" occluded="0" keyframe="1" xtl="149.38" ytl="258.33" xbr="399.80" ybr="522.70" z_order="0" />
+    <box frame="111" outside="0" occluded="0" keyframe="1" xtl="176.82" ytl="277.30" xbr="421.95" ybr="519.80" z_order="0" />
+    <box frame="112" outside="0" occluded="0" keyframe="1" xtl="194.93" ytl="287.70" xbr="436.45" ybr="518.10" z_order="0" />
+    <box frame="113" outside="0" occluded="0" keyframe="1" xtl="216.75" ytl="297.60" xbr="452.05" ybr="516.30" z_order="0" />
+    <box frame="115" outside="0" occluded="0" keyframe="1" xtl="266.70" ytl="314.90" xbr="487.50" ybr="519.10" z_order="0" />
+    <box frame="117" outside="0" occluded="0" keyframe="1" xtl="325.30" ytl="328.60" xbr="530.30" ybr="525.60" z_order="0" />
+    <box frame="118" outside="0" occluded="0" keyframe="1" xtl="356.90" ytl="334.30" xbr="555.10" ybr="531.30" z_order="0" />
+    <box frame="120" outside="0" occluded="0" keyframe="1" xtl="426.10" ytl="345.10" xbr="610.10" ybr="540.10" z_order="0" />
+    <box frame="122" outside="0" occluded="0" keyframe="1" xtl="497.10" ytl="354.50" xbr="669.90" ybr="554.50" z_order="0" />
+    <box frame="124" outside="0" occluded="0" keyframe="1" xtl="566.40" ytl="362.50" xbr="733.60" ybr="571.50" z_order="0" />
+    <box frame="126" outside="0" occluded="0" keyframe="1" xtl="638.10" ytl="369.50" xbr="803.30" ybr="593.90" z_order="0" />
+    <box frame="127" outside="0" occluded="0" keyframe="1" xtl="674.40" ytl="372.70" xbr="840.20" ybr="605.50" z_order="0" />
+    <box frame="129" outside="0" occluded="0" keyframe="1" xtl="748.40" ytl="379.50" xbr="918.60" ybr="634.10" z_order="0" />
+    <box frame="131" outside="0" occluded="0" keyframe="1" xtl="822.90" ytl="388.05" xbr="1001.50" ybr="663.80" z_order="0" />
+    <box frame="132" outside="0" occluded="0" keyframe="1" xtl="859.60" ytl="394.75" xbr="1043.60" ybr="679.30" z_order="0" />
+    <box frame="134" outside="0" occluded="0" keyframe="1" xtl="930.70" ytl="412.25" xbr="1127.40" ybr="712.20" z_order="0" />
+    <box frame="135" outside="0" occluded="0" keyframe="1" xtl="963.50" ytl="423.20" xbr="1167.80" ybr="729.30" z_order="0" />
+    <box frame="137" outside="0" occluded="0" keyframe="1" xtl="1025.10" ytl="446.55" xbr="1242.60" ybr="761.70" z_order="0" />
+    <box frame="138" outside="0" occluded="0" keyframe="1" xtl="1056.00" ytl="458.30" xbr="1275.60" ybr="775.60" z_order="0" />
+    <box frame="141" outside="0" occluded="0" keyframe="1" xtl="1152.20" ytl="488.60" xbr="1367.40" ybr="809.20" z_order="0" />
+    <box frame="142" outside="0" occluded="0" keyframe="1" xtl="1182.80" ytl="496.90" xbr="1396.40" ybr="817.50" z_order="0" />
+    <box frame="143" outside="0" occluded="0" keyframe="1" xtl="1208.60" ytl="504.35" xbr="1423.40" ybr="823.40" z_order="0" />
+    <box frame="144" outside="0" occluded="0" keyframe="1" xtl="1230.20" ytl="511.15" xbr="1449.80" ybr="828.00" z_order="0" />
+    <box frame="145" outside="0" occluded="0" keyframe="1" xtl="1246.40" ytl="516.35" xbr="1469.60" ybr="830.80" z_order="0" />
+    <box frame="146" outside="0" occluded="0" keyframe="1" xtl="1257.40" ytl="520.40" xbr="1482.20" ybr="830.80" z_order="0" />
+    <box frame="147" outside="0" occluded="0" keyframe="1" xtl="1263.00" ytl="523.30" xbr="1487.00" ybr="824.30" z_order="0" />
+    <box frame="148" outside="0" occluded="0" keyframe="1" xtl="1265.00" ytl="524.40" xbr="1485.80" ybr="817.80" z_order="0" />
+    <box frame="149" outside="0" occluded="0" keyframe="1" xtl="1261.80" ytl="524.40" xbr="1477.00" ybr="808.60" z_order="0" />
+    <box frame="150" outside="0" occluded="0" keyframe="1" xtl="1255.00" ytl="523.50" xbr="1463.80" ybr="798.50" z_order="0" />
+    <box frame="151" outside="0" occluded="0" keyframe="1" xtl="1244.60" ytl="521.50" xbr="1447.80" ybr="788.50" z_order="0" />
+    <box frame="152" outside="0" occluded="0" keyframe="1" xtl="1230.60" ytl="518.80" xbr="1429.00" ybr="782.00" z_order="0" />
+    <box frame="153" outside="0" occluded="0" keyframe="1" xtl="1212.60" ytl="515.30" xbr="1407.80" ybr="774.30" z_order="0" />
+    <box frame="154" outside="0" occluded="0" keyframe="1" xtl="1191.80" ytl="510.75" xbr="1383.00" ybr="766.90" z_order="0" />
+    <box frame="156" outside="0" occluded="0" keyframe="1" xtl="1139.80" ytl="497.65" xbr="1323.40" ybr="748.70" z_order="0" />
+    <box frame="159" outside="0" occluded="0" keyframe="1" xtl="1047.80" ytl="470.50" xbr="1223.80" ybr="711.40" z_order="0" />
+    <box frame="160" outside="0" occluded="0" keyframe="1" xtl="1016.20" ytl="460.55" xbr="1190.20" ybr="701.60" z_order="0" />
+    <box frame="162" outside="0" occluded="0" keyframe="1" xtl="954.60" ytl="441.30" xbr="1125.40" ybr="693.20" z_order="0" />
+    <box frame="164" outside="0" occluded="0" keyframe="1" xtl="898.40" ytl="424.20" xbr="1065.40" ybr="688.90" z_order="0" />
+    <box frame="165" outside="0" occluded="0" keyframe="1" xtl="872.70" ytl="416.45" xbr="1037.50" ybr="682.90" z_order="0" />
+    <box frame="167" outside="0" occluded="0" keyframe="1" xtl="822.80" ytl="402.35" xbr="984.80" ybr="661.30" z_order="0" />
+    <box frame="169" outside="0" occluded="0" keyframe="1" xtl="770.00" ytl="389.50" xbr="937.60" ybr="635.60" z_order="0" />
+    <box frame="171" outside="0" occluded="0" keyframe="1" xtl="719.20" ytl="380.25" xbr="893.60" ybr="609.50" z_order="0" />
+    <box frame="173" outside="0" occluded="0" keyframe="1" xtl="675.00" ytl="375.10" xbr="851.00" ybr="586.60" z_order="0" />
+    <box frame="175" outside="0" occluded="0" keyframe="1" xtl="640.90" ytl="373.70" xbr="813.90" ybr="568.60" z_order="0" />
+    <box frame="176" outside="0" occluded="0" keyframe="1" xtl="627.80" ytl="374.00" xbr="799.20" ybr="561.90" z_order="0" />
+    <box frame="177" outside="0" occluded="0" keyframe="1" xtl="617.20" ytl="375.00" xbr="787.60" ybr="556.00" z_order="0" />
+    <box frame="178" outside="0" occluded="0" keyframe="1" xtl="609.60" ytl="376.80" xbr="779.40" ybr="551.80" z_order="0" />
+    <box frame="179" outside="0" occluded="0" keyframe="1" xtl="605.30" ytl="378.90" xbr="774.10" ybr="548.10" z_order="0" />
+    <box frame="180" outside="0" occluded="0" keyframe="1" xtl="601.70" ytl="381.20" xbr="770.90" ybr="546.50" z_order="0" />
+    <box frame="182" outside="0" occluded="0" keyframe="1" xtl="604.60" ytl="387.30" xbr="770.60" ybr="545.80" z_order="0" />
+    <box frame="185" outside="0" occluded="0" keyframe="1" xtl="620.50" ytl="397.70" xbr="779.50" ybr="556.00" z_order="0" />
+    <box frame="187" outside="0" occluded="0" keyframe="1" xtl="638.00" ytl="405.00" xbr="792.40" ybr="566.80" z_order="0" />
+    <box frame="188" outside="0" occluded="0" keyframe="1" xtl="649.00" ytl="408.40" xbr="801.80" ybr="572.40" z_order="0" />
+    <box frame="190" outside="0" occluded="0" keyframe="1" xtl="676.60" ytl="414.00" xbr="827.40" ybr="587.50" z_order="0" />
+    <box frame="192" outside="0" occluded="0" keyframe="1" xtl="708.40" ytl="418.15" xbr="861.00" ybr="607.10" z_order="0" />
+    <box frame="194" outside="0" occluded="0" keyframe="1" xtl="744.50" ytl="422.20" xbr="900.10" ybr="629.40" z_order="0" />
+    <box frame="196" outside="0" occluded="0" keyframe="1" xtl="781.10" ytl="427.35" xbr="942.30" ybr="655.10" z_order="0" />
+    <box frame="199" outside="0" occluded="0" keyframe="1" xtl="841.20" ytl="439.00" xbr="1009.20" ybr="696.10" z_order="0" />
+    <box frame="202" outside="0" occluded="0" keyframe="1" xtl="911.20" ytl="460.55" xbr="1074.20" ybr="736.80" z_order="0" />
+    <box frame="203" outside="0" occluded="0" keyframe="1" xtl="932.30" ytl="469.55" xbr="1094.00" ybr="749.60" z_order="0" />
+    <box frame="205" outside="0" occluded="0" keyframe="1" xtl="968.10" ytl="488.80" xbr="1130.80" ybr="773.00" z_order="0" />
+    <box frame="208" outside="0" occluded="0" keyframe="1" xtl="1014.70" ytl="517.20" xbr="1184.40" ybr="803.30" z_order="0" />
+    <box frame="210" outside="0" occluded="0" keyframe="1" xtl="1043.50" ytl="533.30" xbr="1219.60" ybr="817.50" z_order="0" />
+    <box frame="211" outside="0" occluded="0" keyframe="1" xtl="1054.00" ytl="540.30" xbr="1235.60" ybr="821.50" z_order="0" />
+    <box frame="212" outside="0" occluded="0" keyframe="1" xtl="1062.00" ytl="546.10" xbr="1247.60" ybr="823.90" z_order="0" />
+    <box frame="213" outside="0" occluded="0" keyframe="1" xtl="1066.80" ytl="551.00" xbr="1254.80" ybr="824.60" z_order="0" />
+    <box frame="214" outside="0" occluded="0" keyframe="1" xtl="1068.80" ytl="554.80" xbr="1258.40" ybr="825.20" z_order="0" />
+    <box frame="215" outside="0" occluded="0" keyframe="1" xtl="1068.40" ytl="558.00" xbr="1256.80" ybr="824.60" z_order="0" />
+    <box frame="216" outside="0" occluded="0" keyframe="1" xtl="1065.80" ytl="559.60" xbr="1251.00" ybr="824.80" z_order="0" />
+    <box frame="217" outside="0" occluded="0" keyframe="1" xtl="1060.60" ytl="560.30" xbr="1242.60" ybr="823.90" z_order="0" />
+    <box frame="219" outside="0" occluded="0" keyframe="1" xtl="1042.00" ytl="557.50" xbr="1218.00" ybr="822.90" z_order="0" />
+    <box frame="221" outside="0" occluded="0" keyframe="1" xtl="1014.60" ytl="550.30" xbr="1187.40" ybr="816.30" z_order="0" />
+    <box frame="223" outside="0" occluded="0" keyframe="1" xtl="981.50" ytl="540.60" xbr="1152.00" ybr="805.60" z_order="0" />
+    <box frame="225" outside="0" occluded="0" keyframe="1" xtl="945.10" ytl="531.10" xbr="1116.80" ybr="788.10" z_order="0" />
+    <box frame="227" outside="0" occluded="0" keyframe="1" xtl="903.50" ytl="524.20" xbr="1085.00" ybr="769.80" z_order="0" />
+    <box frame="229" outside="0" occluded="0" keyframe="1" xtl="860.00" ytl="521.30" xbr="1058.40" ybr="749.90" z_order="0" />
+    <box frame="230" outside="0" occluded="0" keyframe="1" xtl="841.40" ytl="521.60" xbr="1046.40" ybr="741.00" z_order="0" />
+    <box frame="231" outside="0" occluded="0" keyframe="1" xtl="826.40" ytl="522.80" xbr="1034.80" ybr="732.60" z_order="0" />
+    <box frame="232" outside="0" occluded="0" keyframe="1" xtl="814.20" ytl="524.60" xbr="1023.00" ybr="725.60" z_order="0" />
+    <box frame="233" outside="0" occluded="0" keyframe="1" xtl="805.60" ytl="526.80" xbr="1010.60" ybr="720.60" z_order="0" />
+    <box frame="235" outside="0" occluded="0" keyframe="1" xtl="792.80" ytl="531.60" xbr="986.60" ybr="713.20" z_order="0" />
+    <box frame="237" outside="0" occluded="0" keyframe="1" xtl="782.40" ytl="537.40" xbr="968.40" ybr="708.60" z_order="0" />
+    <box frame="239" outside="0" occluded="0" keyframe="1" xtl="777.00" ytl="543.40" xbr="960.00" ybr="708.00" z_order="0" />
+    <box frame="241" outside="0" occluded="0" keyframe="1" xtl="778.20" ytl="549.30" xbr="961.60" ybr="711.70" z_order="0" />
+    <box frame="242" outside="0" occluded="0" keyframe="1" xtl="782.80" ytl="552.20" xbr="966.20" ybr="715.40" z_order="0" />
+    <box frame="243" outside="0" occluded="0" keyframe="1" xtl="788.50" ytl="555.10" xbr="972.90" ybr="719.50" z_order="0" />
+    <box frame="245" outside="0" occluded="0" keyframe="1" xtl="803.30" ytl="559.30" xbr="991.10" ybr="729.70" z_order="0" />
+    <box frame="247" outside="0" occluded="0" keyframe="1" xtl="823.20" ytl="560.70" xbr="1015.60" ybr="737.10" z_order="0" />
+    <box frame="249" outside="0" occluded="0" keyframe="1" xtl="838.40" ytl="560.50" xbr="1035.20" ybr="740.10" z_order="0" />
+  </track>
+  <track id="1" label="skiing" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1459.00" ytl="693.50" xbr="1493.00" ybr="755.90" z_order="0" />
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1453.00" ytl="692.00" xbr="1482.20" ybr="751.40" z_order="0" />
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="1425.60" ytl="686.70" xbr="1451.20" ybr="737.50" z_order="0" />
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="1412.60" ytl="683.67" xbr="1440.07" ybr="730.53" z_order="0" />
+    <box frame="20" outside="0" occluded="0" keyframe="1" xtl="1407.20" ytl="679.50" xbr="1432.80" ybr="723.70" z_order="0" />
+    <box frame="26" outside="0" occluded="0" keyframe="1" xtl="1406.20" ytl="673.30" xbr="1429.40" ybr="715.30" z_order="0" />
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="1410.70" ytl="661.65" xbr="1432.70" ybr="702.45" z_order="0" />
+    <box frame="44" outside="0" occluded="0" keyframe="1" xtl="1408.50" ytl="645.58" xbr="1430.50" ybr="692.25" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="1406.60" ytl="640.80" xbr="1425.80" ybr="687.00" z_order="0" />
+    <box frame="52" outside="0" occluded="0" keyframe="1" xtl="1401.04" ytl="639.58" xbr="1420.24" ybr="681.90" z_order="0" />
+    <box frame="55" outside="0" occluded="0" keyframe="1" xtl="1391.40" ytl="636.80" xbr="1411.40" ybr="677.00" z_order="0" />
+    <box frame="59" outside="0" occluded="0" keyframe="1" xtl="1375.56" ytl="632.42" xbr="1394.76" ybr="670.90" z_order="0" />
+    <box frame="61" outside="0" occluded="0" keyframe="1" xtl="1365.80" ytl="629.80" xbr="1383.40" ybr="667.40" z_order="0" />
+    <box frame="64" outside="0" occluded="0" keyframe="1" xtl="1346.80" ytl="625.00" xbr="1363.20" ybr="661.00" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="1314.20" ytl="618.30" xbr="1330.60" ybr="652.70" z_order="0" />
+    <box frame="73" outside="0" occluded="0" keyframe="1" xtl="1265.00" ytl="610.70" xbr="1279.80" ybr="645.30" z_order="0" />
+    <box frame="77" outside="0" occluded="0" keyframe="1" xtl="1230.80" ytl="607.40" xbr="1245.20" ybr="640.40" z_order="0" />
+    <box frame="82" outside="0" occluded="0" keyframe="1" xtl="1192.00" ytl="604.90" xbr="1206.80" ybr="637.50" z_order="0" />
+    <box frame="86" outside="0" occluded="0" keyframe="1" xtl="1169.80" ytl="604.70" xbr="1183.40" ybr="636.90" z_order="0" />
+    <box frame="89" outside="0" occluded="0" keyframe="1" xtl="1161.60" ytl="605.20" xbr="1176.40" ybr="636.20" z_order="0" />
+    <box frame="91" outside="0" occluded="0" keyframe="1" xtl="1161.60" ytl="605.40" xbr="1176.40" ybr="635.60" z_order="0" />
+    <box frame="94" outside="0" occluded="0" keyframe="1" xtl="1169.80" ytl="605.60" xbr="1183.40" ybr="635.40" z_order="0" />
+    <box frame="98" outside="0" occluded="0" keyframe="1" xtl="1187.80" ytl="607.70" xbr="1202.20" ybr="635.90" z_order="0" />
+    <box frame="99" outside="1" occluded="0" keyframe="1" xtl="1187.80" ytl="607.70" xbr="1202.20" ybr="635.90" z_order="0" />
+  </track>
+  <track id="2" label="skiing" source="manual">
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1835.60" ytl="871.80" xbr="1916.40" ybr="902.20" z_order="0" />
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="1813.77" ytl="864.39" xbr="1912.40" ybr="897.93" z_order="0" />
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="1809.62" ytl="862.64" xbr="1911.33" ybr="895.88" z_order="0" />
+    <box frame="50" outside="0" occluded="0" keyframe="1" xtl="1840.38" ytl="817.86" xbr="1898.67" ybr="836.62" z_order="0" />
+    <box frame="51" outside="0" occluded="0" keyframe="1" xtl="1840.63" ytl="816.21" xbr="1898.80" ybr="835.07" z_order="0" />
+    <box frame="53" outside="0" occluded="0" keyframe="1" xtl="1839.84" ytl="812.34" xbr="1905.27" ybr="832.61" z_order="0" />
+    <box frame="55" outside="0" occluded="0" keyframe="1" xtl="1836.00" ytl="807.40" xbr="1913.00" ybr="830.80" z_order="0" />
+    <box frame="56" outside="0" occluded="0" keyframe="1" xtl="1833.40" ytl="804.60" xbr="1914.00" ybr="828.40" z_order="0" />
+    <box frame="58" outside="0" occluded="0" keyframe="1" xtl="1824.80" ytl="797.80" xbr="1908.80" ybr="823.00" z_order="0" />
+    <box frame="59" outside="0" occluded="0" keyframe="1" xtl="1819.20" ytl="793.80" xbr="1903.40" ybr="819.20" z_order="0" />
+    <box frame="62" outside="0" occluded="0" keyframe="1" xtl="1796.30" ytl="781.10" xbr="1875.70" ybr="803.50" z_order="0" />
+    <box frame="64" outside="0" occluded="0" keyframe="1" xtl="1775.30" ytl="772.20" xbr="1852.10" ybr="791.80" z_order="0" />
+    <box frame="66" outside="0" occluded="0" keyframe="1" xtl="1750.20" ytl="762.70" xbr="1827.00" ybr="781.60" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="1721.00" ytl="753.70" xbr="1797.40" ybr="772.00" z_order="0" />
+    <box frame="71" outside="0" occluded="0" keyframe="1" xtl="1671.60" ytl="742.20" xbr="1746.00" ybr="759.40" z_order="0" />
+    <box frame="73" outside="0" occluded="0" keyframe="1" xtl="1638.20" ytl="735.40" xbr="1717.80" ybr="754.20" z_order="0" />
+    <box frame="77" outside="0" occluded="0" keyframe="1" xtl="1573.20" ytl="721.40" xbr="1652.00" ybr="742.20" z_order="0" />
+    <box frame="78" outside="0" occluded="0" keyframe="1" xtl="1557.44" ytl="718.26" xbr="1633.04" ybr="739.06" z_order="0" />
+    <box frame="82" outside="0" occluded="0" keyframe="1" xtl="1497.60" ytl="709.90" xbr="1573.60" ybr="727.90" z_order="0" />
+    <box frame="85" outside="0" occluded="0" keyframe="1" xtl="1457.36" ytl="704.74" xbr="1532.96" ybr="721.34" z_order="0" />
+    <box frame="86" outside="0" occluded="0" keyframe="1" xtl="1445.80" ytl="702.80" xbr="1522.20" ybr="720.40" z_order="0" />
+    <box frame="87" outside="0" occluded="0" keyframe="1" xtl="1435.30" ytl="700.95" xbr="1519.30" ybr="721.15" z_order="0" />
+    <box frame="89" outside="0" occluded="0" keyframe="1" xtl="1416.10" ytl="697.75" xbr="1528.50" ybr="725.55" z_order="0" />
+    <box frame="91" outside="0" occluded="0" keyframe="1" xtl="1403.70" ytl="695.92" xbr="1542.61" ybr="729.43" z_order="0" />
+    <box frame="92" outside="0" occluded="0" keyframe="1" xtl="1400.00" ytl="695.35" xbr="1545.02" ybr="729.96" z_order="0" />
+    <box frame="93" outside="0" occluded="0" keyframe="1" xtl="1398.00" ytl="694.91" xbr="1542.36" ybr="729.27" z_order="0" />
+    <box frame="101" outside="0" occluded="0" keyframe="1" xtl="1391.55" ytl="690.55" xbr="1537.33" ybr="726.54" z_order="0" />
+    <box frame="103" outside="0" occluded="0" keyframe="1" xtl="1397.30" ytl="689.51" xbr="1543.26" ybr="726.67" z_order="0" />
+    <box frame="105" outside="0" occluded="0" keyframe="1" xtl="1409.58" ytl="688.52" xbr="1552.94" ybr="726.84" z_order="0" />
+    <box frame="106" outside="0" occluded="0" keyframe="1" xtl="1416.99" ytl="688.06" xbr="1555.07" ybr="726.02" z_order="0" />
+    <box frame="107" outside="0" occluded="0" keyframe="1" xtl="1424.73" ytl="687.62" xbr="1554.89" ybr="724.54" z_order="0" />
+    <box frame="110" outside="0" occluded="0" keyframe="1" xtl="1449.37" ytl="686.63" xbr="1545.21" ybr="717.11" z_order="0" />
+    <box frame="112" outside="0" occluded="0" keyframe="1" xtl="1465.02" ytl="686.98" xbr="1547.66" ybr="713.06" z_order="0" />
+    <box frame="113" outside="0" occluded="0" keyframe="1" xtl="1472.50" ytl="687.50" xbr="1552.50" ybr="711.50" z_order="0" />
+    <box frame="114" outside="0" occluded="0" keyframe="1" xtl="1479.70" ytl="688.00" xbr="1562.90" ybr="712.00" z_order="0" />
+    <box frame="115" outside="0" occluded="0" keyframe="1" xtl="1485.85" ytl="688.30" xbr="1577.65" ybr="714.10" z_order="0" />
+    <box frame="118" outside="0" occluded="0" keyframe="1" xtl="1496.80" ytl="688.15" xbr="1630.60" ybr="725.95" z_order="0" />
+    <box frame="119" outside="1" occluded="0" keyframe="1" xtl="1496.80" ytl="688.15" xbr="1630.60" ybr="725.95" z_order="0" />
+  </track>
+  <track id="3" label="skiing" source="manual">
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1860.80" ytl="790.30" xbr="1908.00" ybr="892.90" z_order="0" />
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="1848.40" ytl="787.80" xbr="1897.20" ybr="889.00" z_order="0" />
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="1832.00" ytl="784.60" xbr="1883.20" ybr="884.00" z_order="0" />
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="1792.60" ytl="776.80" xbr="1849.40" ybr="873.20" z_order="0" />
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="1758.00" ytl="771.10" xbr="1820.40" ybr="862.30" z_order="0" />
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="1716.00" ytl="764.50" xbr="1785.60" ybr="845.90" z_order="0" />
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="1695.40" ytl="760.70" xbr="1769.00" ybr="835.90" z_order="0" />
+    <box frame="20" outside="0" occluded="0" keyframe="1" xtl="1688.00" ytl="759.20" xbr="1763.20" ybr="831.80" z_order="0" />
+    <box frame="21" outside="0" occluded="0" keyframe="1" xtl="1681.80" ytl="757.60" xbr="1758.20" ybr="828.20" z_order="0" />
+    <box frame="23" outside="0" occluded="0" keyframe="1" xtl="1678.40" ytl="754.70" xbr="1751.60" ybr="821.30" z_order="0" />
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="1680.60" ytl="752.30" xbr="1748.20" ybr="816.90" z_order="0" />
+    <box frame="27" outside="0" occluded="0" keyframe="1" xtl="1684.80" ytl="749.40" xbr="1748.40" ybr="814.60" z_order="0" />
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="1689.80" ytl="746.60" xbr="1752.60" ybr="815.00" z_order="0" />
+    <box frame="31" outside="0" occluded="0" keyframe="1" xtl="1697.40" ytl="743.80" xbr="1760.20" ybr="817.60" z_order="0" />
+    <box frame="33" outside="0" occluded="0" keyframe="1" xtl="1710.80" ytl="741.20" xbr="1771.20" ybr="820.60" z_order="0" />
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="1728.00" ytl="738.80" xbr="1785.20" ybr="822.60" z_order="0" />
+    <box frame="39" outside="0" occluded="0" keyframe="1" xtl="1767.20" ytl="738.10" xbr="1820.40" ybr="829.50" z_order="0" />
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="1799.00" ytl="740.90" xbr="1853.80" ybr="834.10" z_order="0" />
+    <box frame="46" outside="0" occluded="0" keyframe="1" xtl="1821.00" ytl="743.50" xbr="1871.00" ybr="833.50" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="1837.60" ytl="744.80" xbr="1885.20" ybr="832.40" z_order="0" />
+    <box frame="51" outside="0" occluded="0" keyframe="1" xtl="1843.60" ytl="744.40" xbr="1892.80" ybr="830.40" z_order="0" />
+    <box frame="54" outside="0" occluded="0" keyframe="1" xtl="1845.80" ytl="742.00" xbr="1897.80" ybr="825.40" z_order="0" />
+    <box frame="57" outside="0" occluded="0" keyframe="1" xtl="1841.60" ytl="736.30" xbr="1892.80" ybr="818.10" z_order="0" />
+    <box frame="59" outside="0" occluded="0" keyframe="1" xtl="1833.80" ytl="731.10" xbr="1884.20" ybr="810.70" z_order="0" />
+    <box frame="61" outside="0" occluded="0" keyframe="1" xtl="1820.80" ytl="724.00" xbr="1870.40" ybr="801.20" z_order="0" />
+    <box frame="63" outside="0" occluded="0" keyframe="1" xtl="1802.80" ytl="715.60" xbr="1852.00" ybr="790.80" z_order="0" />
+    <box frame="66" outside="0" occluded="0" keyframe="1" xtl="1765.80" ytl="702.30" xbr="1814.60" ybr="775.70" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="1736.20" ytl="693.70" xbr="1782.20" ybr="765.90" z_order="0" />
+    <box frame="71" outside="0" occluded="0" keyframe="1" xtl="1686.20" ytl="681.90" xbr="1731.00" ybr="753.50" z_order="0" />
+    <box frame="78" outside="0" occluded="0" keyframe="1" xtl="1575.80" ytl="661.10" xbr="1613.40" ybr="730.30" z_order="0" />
+    <box frame="81" outside="0" occluded="0" keyframe="1" xtl="1531.00" ytl="654.00" xbr="1567.00" ybr="722.20" z_order="0" />
+    <box frame="85" outside="0" occluded="0" keyframe="1" xtl="1477.20" ytl="645.90" xbr="1512.00" ybr="714.10" z_order="0" />
+    <box frame="88" outside="0" occluded="0" keyframe="1" xtl="1444.20" ytl="640.80" xbr="1479.00" ybr="709.20" z_order="0" />
+    <box frame="90" outside="0" occluded="0" keyframe="1" xtl="1426.80" ytl="637.10" xbr="1462.40" ybr="706.30" z_order="0" />
+    <box frame="93" outside="0" occluded="0" keyframe="1" xtl="1410.20" ytl="632.60" xbr="1443.80" ybr="703.00" z_order="0" />
+    <box frame="96" outside="0" occluded="0" keyframe="1" xtl="1402.40" ytl="628.90" xbr="1434.40" ybr="701.90" z_order="0" />
+    <box frame="99" outside="0" occluded="0" keyframe="1" xtl="1402.00" ytl="625.80" xbr="1434.00" ybr="701.80" z_order="0" />
+    <box frame="101" outside="0" occluded="0" keyframe="1" xtl="1408.20" ytl="623.50" xbr="1440.20" ybr="702.50" z_order="0" />
+    <box frame="103" outside="0" occluded="0" keyframe="1" xtl="1418.00" ytl="621.40" xbr="1450.40" ybr="701.60" z_order="0" />
+    <box frame="106" outside="0" occluded="0" keyframe="1" xtl="1440.20" ytl="618.40" xbr="1471.40" ybr="698.60" z_order="0" />
+    <box frame="109" outside="0" occluded="0" keyframe="1" xtl="1465.80" ytl="616.10" xbr="1496.20" ybr="698.90" z_order="0" />
+    <box frame="112" outside="0" occluded="0" keyframe="1" xtl="1487.60" ytl="614.20" xbr="1520.40" ybr="700.00" z_order="0" />
+    <box frame="114" outside="0" occluded="0" keyframe="1" xtl="1500.00" ytl="612.20" xbr="1535.60" ybr="699.40" z_order="0" />
+    <box frame="117" outside="0" occluded="0" keyframe="1" xtl="1512.00" ytl="608.60" xbr="1556.40" ybr="698.60" z_order="0" />
+    <box frame="120" outside="0" occluded="0" keyframe="1" xtl="1522.40" ytl="607.40" xbr="1574.00" ybr="698.20" z_order="0" />
+    <box frame="122" outside="0" occluded="0" keyframe="1" xtl="1524.80" ytl="607.20" xbr="1583.20" ybr="696.80" z_order="0" />
+    <box frame="125" outside="0" occluded="0" keyframe="1" xtl="1527.20" ytl="608.00" xbr="1593.20" ybr="691.80" z_order="0" />
+    <box frame="129" outside="0" occluded="0" keyframe="1" xtl="1530.20" ytl="608.90" xbr="1603.00" ybr="683.10" z_order="0" />
+    <box frame="133" outside="0" occluded="0" keyframe="1" xtl="1531.00" ytl="605.75" xbr="1607.00" ybr="673.75" z_order="0" />
+    <box frame="138" outside="0" occluded="0" keyframe="1" xtl="1528.20" ytl="597.35" xbr="1604.20" ybr="665.35" z_order="0" />
+    <box frame="141" outside="0" occluded="0" keyframe="1" xtl="1523.60" ytl="591.30" xbr="1600.40" ybr="659.50" z_order="0" />
+    <box frame="143" outside="0" occluded="0" keyframe="1" xtl="1518.80" ytl="587.50" xbr="1596.00" ybr="656.10" z_order="0" />
+    <box frame="150" outside="0" occluded="0" keyframe="1" xtl="1502.60" ytl="576.20" xbr="1574.60" ybr="652.40" z_order="0" />
+    <box frame="154" outside="0" occluded="0" keyframe="1" xtl="1493.80" ytl="573.80" xbr="1565.80" ybr="654.00" z_order="0" />
+    <box frame="158" outside="0" occluded="0" keyframe="1" xtl="1486.60" ytl="575.00" xbr="1557.40" ybr="659.80" z_order="0" />
+    <box frame="160" outside="0" occluded="0" keyframe="1" xtl="1486.60" ytl="576.50" xbr="1555.40" ybr="664.30" z_order="0" />
+    <box frame="162" outside="0" occluded="0" keyframe="1" xtl="1490.20" ytl="578.60" xbr="1555.80" ybr="669.20" z_order="0" />
+    <box frame="165" outside="0" occluded="0" keyframe="1" xtl="1502.40" ytl="582.30" xbr="1562.00" ybr="677.90" z_order="0" />
+    <box frame="168" outside="0" occluded="0" keyframe="1" xtl="1521.40" ytl="586.90" xbr="1575.80" ybr="688.10" z_order="0" />
+    <box frame="175" outside="0" occluded="0" keyframe="1" xtl="1565.00" ytl="601.20" xbr="1622.60" ybr="708.40" z_order="0" />
+    <box frame="180" outside="0" occluded="0" keyframe="1" xtl="1606.40" ytl="616.90" xbr="1662.40" ybr="724.50" z_order="0" />
+    <box frame="184" outside="0" occluded="0" keyframe="1" xtl="1634.80" ytl="629.30" xbr="1694.00" ybr="734.50" z_order="0" />
+    <box frame="185" outside="0" occluded="0" keyframe="1" xtl="1640.80" ytl="632.50" xbr="1702.00" ybr="739.70" z_order="0" />
+    <box frame="189" outside="0" occluded="0" keyframe="1" xtl="1661.00" ytl="645.00" xbr="1725.80" ybr="751.20" z_order="0" />
+    <box frame="192" outside="0" occluded="0" keyframe="1" xtl="1670.80" ytl="652.10" xbr="1734.80" ybr="756.30" z_order="0" />
+    <box frame="195" outside="0" occluded="0" keyframe="1" xtl="1674.40" ytl="655.50" xbr="1735.60" ybr="761.70" z_order="0" />
+    <box frame="197" outside="0" occluded="0" keyframe="1" xtl="1672.20" ytl="656.70" xbr="1731.80" ybr="765.30" z_order="0" />
+    <box frame="200" outside="0" occluded="0" keyframe="1" xtl="1661.20" ytl="657.10" xbr="1718.40" ybr="767.10" z_order="0" />
+    <box frame="202" outside="0" occluded="0" keyframe="1" xtl="1648.80" ytl="655.90" xbr="1703.60" ybr="765.90" z_order="0" />
+    <box frame="204" outside="0" occluded="0" keyframe="1" xtl="1632.40" ytl="654.10" xbr="1685.60" ybr="764.70" z_order="0" />
+    <box frame="207" outside="0" occluded="0" keyframe="1" xtl="1603.20" ytl="650.90" xbr="1657.60" ybr="762.30" z_order="0" />
+    <box frame="211" outside="0" occluded="0" keyframe="1" xtl="1560.00" ytl="647.40" xbr="1618.80" ybr="754.40" z_order="0" />
+    <box frame="216" outside="0" occluded="0" keyframe="1" xtl="1502.60" ytl="648.50" xbr="1565.00" ybr="745.30" z_order="0" />
+    <box frame="220" outside="0" occluded="0" keyframe="1" xtl="1461.40" ytl="653.70" xbr="1532.60" ybr="742.30" z_order="0" />
+    <box frame="222" outside="0" occluded="0" keyframe="1" xtl="1444.80" ytl="656.70" xbr="1518.80" ybr="742.30" z_order="0" />
+    <box frame="224" outside="0" occluded="0" keyframe="1" xtl="1431.40" ytl="659.40" xbr="1507.40" ybr="742.60" z_order="0" />
+    <box frame="228" outside="0" occluded="0" keyframe="1" xtl="1415.80" ytl="664.60" xbr="1491.80" ybr="743.60" z_order="0" />
+    <box frame="231" outside="0" occluded="0" keyframe="1" xtl="1412.60" ytl="665.90" xbr="1488.60" ybr="744.50" z_order="0" />
+    <box frame="233" outside="0" occluded="0" keyframe="1" xtl="1415.20" ytl="666.40" xbr="1491.20" ybr="745.20" z_order="0" />
+    <box frame="236" outside="0" occluded="0" keyframe="1" xtl="1423.20" ytl="667.80" xbr="1499.20" ybr="747.20" z_order="0" />
+    <box frame="239" outside="0" occluded="0" keyframe="1" xtl="1435.20" ytl="669.40" xbr="1512.80" ybr="752.00" z_order="0" />
+    <box frame="241" outside="0" occluded="0" keyframe="1" xtl="1448.20" ytl="670.60" xbr="1526.20" ybr="756.20" z_order="0" />
+    <box frame="243" outside="0" occluded="0" keyframe="1" xtl="1464.80" ytl="671.80" xbr="1542.40" ybr="761.00" z_order="0" />
+    <box frame="247" outside="0" occluded="0" keyframe="1" xtl="1506.00" ytl="674.00" xbr="1579.60" ybr="772.00" z_order="0" />
+    <box frame="249" outside="0" occluded="0" keyframe="1" xtl="1522.40" ytl="674.20" xbr="1592.80" ybr="775.80" z_order="0" />
+  </track>
+  <track id="4" label="skiing" source="manual">
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="758.00" ytl="481.60" xbr="849.60" ybr="607.80" z_order="0" />
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="744.90" ytl="473.60" xbr="834.50" ybr="598.00" z_order="0" />
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="726.90" ytl="462.40" xbr="812.10" ybr="585.40" z_order="0" />
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="681.20" ytl="433.55" xbr="762.60" ybr="555.60" z_order="0" />
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="657.80" ytl="419.20" xbr="748.80" ybr="545.70" z_order="0" />
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="636.21" ytl="407.40" xbr="731.50" ybr="531.25" z_order="0" />
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="616.42" ytl="398.30" xbr="717.50" ybr="518.05" z_order="0" />
+    <box frame="21" outside="0" occluded="0" keyframe="1" xtl="581.06" ytl="387.50" xbr="688.00" ybr="495.00" z_order="0" />
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="519.19" ytl="377.50" xbr="608.00" ybr="464.00" z_order="0" />
+    <box frame="26" outside="0" occluded="0" keyframe="1" xtl="505.94" ytl="375.40" xbr="591.57" ybr="458.64" z_order="0" />
+    <box frame="27" outside="0" occluded="0" keyframe="1" xtl="494.91" ytl="373.70" xbr="578.71" ybr="455.67" z_order="0" />
+    <box frame="28" outside="0" occluded="0" keyframe="1" xtl="486.09" ytl="372.40" xbr="569.42" ybr="455.09" z_order="0" />
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="479.50" ytl="371.50" xbr="563.70" ybr="456.90" z_order="0" />
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="453.25" ytl="368.50" xbr="550.80" ybr="482.10" z_order="0" />
+    <box frame="37" outside="0" occluded="0" keyframe="1" xtl="449.83" ytl="368.20" xbr="549.59" ybr="482.88" z_order="0" />
+    <box frame="39" outside="0" occluded="0" keyframe="1" xtl="455.75" ytl="369.00" xbr="554.40" ybr="481.55" z_order="0" />
+    <box frame="40" outside="0" occluded="0" keyframe="1" xtl="462.95" ytl="369.80" xbr="559.85" ybr="480.68" z_order="0" />
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="491.00" ytl="372.50" xbr="582.50" ybr="489.25" z_order="0" />
+    <box frame="45" outside="0" occluded="0" keyframe="1" xtl="515.30" ytl="374.80" xbr="604.95" ybr="495.73" z_order="0" />
+    <box frame="46" outside="0" occluded="0" keyframe="1" xtl="530.14" ytl="376.72" xbr="619.16" ybr="498.60" z_order="0" />
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="566.27" ytl="382.73" xbr="654.07" ybr="503.13" z_order="0" />
+    <box frame="54" outside="0" occluded="0" keyframe="1" xtl="692.56" ytl="409.78" xbr="770.89" ybr="510.28" z_order="0" />
+    <box frame="56" outside="0" occluded="0" keyframe="1" xtl="734.12" ytl="422.12" xbr="812.52" ybr="518.96" z_order="0" />
+    <box frame="58" outside="0" occluded="0" keyframe="1" xtl="774.50" ytl="438.62" xbr="857.50" ybr="536.25" z_order="0" />
+    <box frame="59" outside="0" occluded="0" keyframe="1" xtl="793.50" ytl="449.23" xbr="879.90" ybr="548.95" z_order="0" />
+    <box frame="60" outside="0" occluded="0" keyframe="1" xtl="811.75" ytl="459.75" xbr="901.42" ybr="565.41" z_order="0" />
+    <box frame="61" outside="0" occluded="0" keyframe="1" xtl="829.25" ytl="470.19" xbr="922.05" ybr="585.62" z_order="0" />
+    <box frame="62" outside="0" occluded="0" keyframe="1" xtl="846.00" ytl="480.55" xbr="941.80" ybr="609.60" z_order="0" />
+    <box frame="63" outside="0" occluded="0" keyframe="1" xtl="861.30" ytl="490.83" xbr="956.30" ybr="627.10" z_order="0" />
+    <box frame="64" outside="0" occluded="0" keyframe="1" xtl="875.90" ytl="500.23" xbr="966.90" ybr="637.30" z_order="0" />
+    <box frame="65" outside="0" occluded="0" keyframe="1" xtl="889.00" ytl="509.34" xbr="975.53" ybr="642.17" z_order="0" />
+    <box frame="66" outside="0" occluded="0" keyframe="1" xtl="899.40" ytl="517.28" xbr="981.00" ybr="640.80" z_order="0" />
+    <box frame="67" outside="0" occluded="0" keyframe="1" xtl="906.70" ytl="523.43" xbr="984.10" ybr="633.80" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="911.60" ytl="528.10" xbr="984.80" ybr="622.50" z_order="0" />
+    <box frame="69" outside="0" occluded="0" keyframe="1" xtl="912.80" ytl="530.90" xbr="985.00" ybr="615.30" z_order="0" />
+    <box frame="71" outside="0" occluded="0" keyframe="1" xtl="907.10" ytl="533.10" xbr="977.10" ybr="600.70" z_order="0" />
+    <box frame="72" outside="0" occluded="0" keyframe="1" xtl="901.40" ytl="534.50" xbr="968.40" ybr="594.10" z_order="0" />
+    <box frame="73" outside="0" occluded="0" keyframe="1" xtl="893.60" ytl="536.30" xbr="961.00" ybr="596.50" z_order="0" />
+    <box frame="75" outside="0" occluded="0" keyframe="1" xtl="874.30" ytl="540.40" xbr="945.10" ybr="617.40" z_order="0" />
+    <box frame="77" outside="0" occluded="0" keyframe="1" xtl="848.90" ytl="542.80" xbr="926.90" ybr="637.20" z_order="0" />
+    <box frame="78" outside="0" occluded="0" keyframe="1" xtl="833.50" ytl="543.20" xbr="914.70" ybr="646.60" z_order="0" />
+    <box frame="80" outside="0" occluded="0" keyframe="1" xtl="810.20" ytl="543.60" xbr="894.20" ybr="649.00" z_order="0" />
+    <box frame="81" outside="1" occluded="0" keyframe="1" xtl="810.20" ytl="543.60" xbr="894.20" ybr="649.00" z_order="0" />
+  </track>
+  <track id="5" label="skiing" source="manual">
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="784.20" ytl="699.90" xbr="872.20" ybr="759.30" z_order="0" />
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="768.00" ytl="693.65" xbr="855.70" ybr="749.75" z_order="0" />
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="741.20" ytl="685.15" xbr="833.10" ybr="737.85" z_order="0" />
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="671.50" ytl="665.85" xbr="774.60" ybr="709.15" z_order="0" />
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="585.15" ytl="646.90" xbr="717.90" ybr="681.90" z_order="0" />
+    <box frame="20" outside="0" occluded="0" keyframe="1" xtl="546.50" ytl="637.40" xbr="693.90" ybr="667.80" z_order="0" />
+    <box frame="21" outside="0" occluded="0" keyframe="1" xtl="508.75" ytl="626.00" xbr="674.60" ybr="655.40" z_order="0" />
+    <box frame="22" outside="0" occluded="0" keyframe="1" xtl="477.25" ytl="614.70" xbr="659.70" ybr="645.10" z_order="0" />
+    <box frame="23" outside="0" occluded="0" keyframe="1" xtl="451.05" ytl="602.70" xbr="649.10" ybr="636.10" z_order="0" />
+    <box frame="24" outside="0" occluded="0" keyframe="1" xtl="435.90" ytl="590.30" xbr="641.60" ybr="628.10" z_order="0" />
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="431.58" ytl="580.55" xbr="636.62" ybr="622.25" z_order="0" />
+    <box frame="26" outside="0" occluded="0" keyframe="1" xtl="437.38" ytl="574.65" xbr="632.78" ybr="617.55" z_order="0" />
+    <box frame="27" outside="0" occluded="0" keyframe="1" xtl="447.15" ytl="569.90" xbr="630.15" ybr="613.50" z_order="0" />
+    <box frame="28" outside="0" occluded="0" keyframe="1" xtl="463.75" ytl="568.50" xbr="627.75" ybr="609.50" z_order="0" />
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="476.18" ytl="568.70" xbr="625.65" ybr="606.50" z_order="0" />
+    <box frame="30" outside="0" occluded="0" keyframe="1" xtl="484.43" ytl="567.85" xbr="623.83" ybr="603.75" z_order="0" />
+    <box frame="31" outside="0" occluded="0" keyframe="1" xtl="488.48" ytl="565.95" xbr="622.28" ybr="601.25" z_order="0" />
+    <box frame="32" outside="0" occluded="0" keyframe="1" xtl="489.30" ytl="563.00" xbr="621.10" ybr="599.00" z_order="0" />
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="481.98" ytl="553.50" xbr="622.40" ybr="595.70" z_order="0" />
+    <box frame="38" outside="0" occluded="0" keyframe="1" xtl="479.98" ytl="552.40" xbr="634.60" ybr="597.80" z_order="0" />
+    <box frame="39" outside="0" occluded="0" keyframe="1" xtl="473.53" ytl="554.40" xbr="641.15" ybr="600.00" z_order="0" />
+    <box frame="41" outside="0" occluded="0" keyframe="1" xtl="446.35" ytl="558.00" xbr="656.15" ybr="606.40" z_order="0" />
+    <box frame="42" outside="0" occluded="0" keyframe="1" xtl="437.70" ytl="559.20" xbr="665.30" ybr="611.20" z_order="0" />
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="432.40" ytl="558.60" xbr="675.40" ybr="617.00" z_order="0" />
+    <box frame="44" outside="0" occluded="0" keyframe="1" xtl="444.70" ytl="557.70" xbr="686.85" ybr="623.10" z_order="0" />
+    <box frame="46" outside="0" occluded="0" keyframe="1" xtl="484.85" ytl="561.80" xbr="715.55" ybr="639.00" z_order="0" />
+    <box frame="47" outside="0" occluded="0" keyframe="1" xtl="501.30" ytl="567.60" xbr="732.00" ybr="648.00" z_order="0" />
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="515.70" ytl="576.60" xbr="750.00" ybr="658.20" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="514.95" ytl="586.30" xbr="769.30" ybr="669.90" z_order="0" />
+    <box frame="50" outside="0" occluded="0" keyframe="1" xtl="515.05" ytl="596.17" xbr="793.03" ybr="682.70" z_order="0" />
+    <box frame="51" outside="0" occluded="0" keyframe="1" xtl="520.30" ytl="607.00" xbr="815.50" ybr="695.20" z_order="0" />
+    <box frame="53" outside="0" occluded="0" keyframe="1" xtl="539.90" ytl="632.20" xbr="862.30" ybr="718.00" z_order="0" />
+    <box frame="54" outside="0" occluded="0" keyframe="1" xtl="561.50" ytl="648.00" xbr="887.90" ybr="730.00" z_order="0" />
+    <box frame="55" outside="0" occluded="0" keyframe="1" xtl="588.90" ytl="664.20" xbr="910.90" ybr="740.40" z_order="0" />
+    <box frame="56" outside="0" occluded="0" keyframe="1" xtl="621.00" ytl="684.00" xbr="937.00" ybr="751.20" z_order="0" />
+    <box frame="57" outside="0" occluded="0" keyframe="1" xtl="654.40" ytl="700.50" xbr="964.40" ybr="763.10" z_order="0" />
+    <box frame="58" outside="0" occluded="0" keyframe="1" xtl="692.40" ytl="718.30" xbr="990.20" ybr="772.90" z_order="0" />
+    <box frame="60" outside="0" occluded="0" keyframe="1" xtl="776.30" ytl="747.30" xbr="1036.10" ybr="790.90" z_order="0" />
+    <box frame="61" outside="0" occluded="0" keyframe="1" xtl="815.60" ytl="755.10" xbr="1056.80" ybr="800.90" z_order="0" />
+    <box frame="62" outside="0" occluded="0" keyframe="1" xtl="857.40" ytl="766.60" xbr="1075.40" ybr="811.40" z_order="0" />
+    <box frame="63" outside="0" occluded="0" keyframe="1" xtl="901.00" ytl="773.60" xbr="1092.00" ybr="823.20" z_order="0" />
+    <box frame="64" outside="0" occluded="0" keyframe="1" xtl="944.80" ytl="779.20" xbr="1106.20" ybr="830.60" z_order="0" />
+    <box frame="65" outside="0" occluded="0" keyframe="1" xtl="984.20" ytl="784.60" xbr="1118.00" ybr="836.20" z_order="0" />
+    <box frame="66" outside="0" occluded="0" keyframe="1" xtl="1017.80" ytl="788.77" xbr="1125.40" ybr="839.03" z_order="0" />
+    <box frame="67" outside="0" occluded="0" keyframe="1" xtl="1044.00" ytl="788.73" xbr="1129.60" ybr="838.88" z_order="0" />
+    <box frame="68" outside="0" occluded="0" keyframe="1" xtl="1060.40" ytl="789.05" xbr="1131.60" ybr="837.55" z_order="0" />
+    <box frame="69" outside="0" occluded="0" keyframe="1" xtl="1068.00" ytl="788.75" xbr="1132.00" ybr="838.25" z_order="0" />
+    <box frame="72" outside="0" occluded="0" keyframe="1" xtl="1045.20" ytl="770.83" xbr="1126.00" ybr="838.78" z_order="0" />
+    <box frame="73" outside="1" occluded="0" keyframe="1" xtl="1045.20" ytl="770.83" xbr="1126.00" ybr="838.78" z_order="0" />
+  </track>
+  <track id="6" label="skiing" source="manual">
+    <box frame="98" outside="0" occluded="0" keyframe="1" xtl="228.05" ytl="602.40" xbr="380.60" ybr="648.80" z_order="0" />
+    <box frame="99" outside="0" occluded="0" keyframe="1" xtl="196.76" ytl="595.90" xbr="366.40" ybr="639.10" z_order="0" />
+    <box frame="100" outside="0" occluded="0" keyframe="1" xtl="160.43" ytl="586.90" xbr="349.15" ybr="626.50" z_order="0" />
+    <box frame="101" outside="0" occluded="0" keyframe="1" xtl="118.03" ytl="575.70" xbr="329.95" ybr="610.50" z_order="0" />
+    <box frame="102" outside="0" occluded="0" keyframe="1" xtl="80.68" ytl="563.20" xbr="314.90" ybr="595.60" z_order="0" />
+    <box frame="103" outside="0" occluded="0" keyframe="1" xtl="51.48" ytl="549.77" xbr="306.55" ybr="582.57" z_order="0" />
+    <box frame="104" outside="0" occluded="0" keyframe="1" xtl="34.71" ytl="535.30" xbr="303.50" ybr="570.90" z_order="0" />
+    <box frame="105" outside="0" occluded="0" keyframe="1" xtl="21.80" ytl="520.20" xbr="305.10" ybr="560.60" z_order="0" />
+    <box frame="106" outside="0" occluded="0" keyframe="1" xtl="16.70" ytl="505.00" xbr="310.85" ybr="552.80" z_order="0" />
+    <box frame="107" outside="0" occluded="0" keyframe="1" xtl="15.60" ytl="491.50" xbr="320.80" ybr="547.20" z_order="0" />
+    <box frame="108" outside="0" occluded="0" keyframe="1" xtl="28.34" ytl="481.88" xbr="333.10" ybr="543.43" z_order="0" />
+    <box frame="109" outside="0" occluded="0" keyframe="1" xtl="54.91" ytl="476.15" xbr="347.75" ybr="541.50" z_order="0" />
+    <box frame="110" outside="0" occluded="0" keyframe="1" xtl="85.99" ytl="473.75" xbr="365.50" ybr="540.50" z_order="0" />
+    <box frame="111" outside="0" occluded="0" keyframe="1" xtl="117.49" ytl="473.75" xbr="386.15" ybr="541.90" z_order="0" />
+    <box frame="113" outside="0" occluded="0" keyframe="1" xtl="183.70" ytl="475.60" xbr="431.95" ybr="541.50" z_order="0" />
+    <box frame="115" outside="0" occluded="0" keyframe="1" xtl="227.00" ytl="475.43" xbr="482.65" ybr="543.65" z_order="0" />
+    <box frame="116" outside="0" occluded="0" keyframe="1" xtl="252.70" ytl="475.93" xbr="509.25" ybr="544.95" z_order="0" />
+    <box frame="117" outside="0" occluded="0" keyframe="1" xtl="282.55" ytl="477.62" xbr="537.60" ybr="549.75" z_order="0" />
+    <box frame="118" outside="0" occluded="0" keyframe="1" xtl="314.55" ytl="482.48" xbr="567.50" ybr="554.05" z_order="0" />
+    <box frame="121" outside="0" occluded="0" keyframe="1" xtl="417.45" ytl="501.78" xbr="662.45" ybr="572.05" z_order="0" />
+    <box frame="122" outside="0" occluded="0" keyframe="1" xtl="462.05" ytl="511.58" xbr="695.65" ybr="579.45" z_order="0" />
+    <box frame="124" outside="0" occluded="0" keyframe="1" xtl="514.20" ytl="528.00" xbr="764.20" ybr="596.00" z_order="0" />
+    <box frame="125" outside="0" occluded="0" keyframe="1" xtl="559.30" ytl="539.80" xbr="800.30" ybr="605.00" z_order="0" />
+    <box frame="126" outside="0" occluded="0" keyframe="1" xtl="598.40" ytl="551.45" xbr="838.10" ybr="615.85" z_order="0" />
+    <box frame="127" outside="0" occluded="0" keyframe="1" xtl="622.20" ytl="561.65" xbr="876.90" ybr="627.25" z_order="0" />
+    <box frame="128" outside="0" occluded="0" keyframe="1" xtl="657.00" ytl="575.05" xbr="916.70" ybr="640.45" z_order="0" />
+    <box frame="129" outside="0" occluded="0" keyframe="1" xtl="694.60" ytl="590.65" xbr="956.70" ybr="657.45" z_order="0" />
+    <box frame="130" outside="0" occluded="0" keyframe="1" xtl="715.80" ytl="604.55" xbr="995.50" ybr="674.15" z_order="0" />
+    <box frame="131" outside="0" occluded="0" keyframe="1" xtl="744.40" ytl="619.40" xbr="1035.80" ybr="691.80" z_order="0" />
+    <box frame="132" outside="0" occluded="0" keyframe="1" xtl="781.00" ytl="635.20" xbr="1075.40" ybr="709.20" z_order="0" />
+    <box frame="133" outside="0" occluded="0" keyframe="1" xtl="818.30" ytl="651.80" xbr="1116.40" ybr="725.40" z_order="0" />
+    <box frame="134" outside="0" occluded="0" keyframe="1" xtl="861.70" ytl="669.80" xbr="1157.80" ybr="740.40" z_order="0" />
+    <box frame="135" outside="0" occluded="0" keyframe="1" xtl="909.20" ytl="689.00" xbr="1199.60" ybr="754.00" z_order="0" />
+    <box frame="137" outside="0" occluded="0" keyframe="1" xtl="1021.80" ytl="724.40" xbr="1279.00" ybr="776.60" z_order="0" />
+    <box frame="138" outside="0" occluded="0" keyframe="1" xtl="1076.70" ytl="738.30" xbr="1317.00" ybr="787.50" z_order="0" />
+    <box frame="140" outside="0" occluded="0" keyframe="1" xtl="1187.50" ytl="757.10" xbr="1387.50" ybr="808.70" z_order="0" />
+    <box frame="141" outside="0" occluded="0" keyframe="1" xtl="1238.30" ytl="766.50" xbr="1419.10" ybr="818.90" z_order="0" />
+    <box frame="142" outside="0" occluded="0" keyframe="1" xtl="1281.06" ytl="773.10" xbr="1444.10" ybr="825.82" z_order="0" />
+    <box frame="143" outside="0" occluded="0" keyframe="1" xtl="1318.58" ytl="777.20" xbr="1462.90" ybr="830.76" z_order="0" />
+    <box frame="144" outside="0" occluded="0" keyframe="1" xtl="1347.66" ytl="779.40" xbr="1476.30" ybr="833.52" z_order="0" />
+    <box frame="145" outside="0" occluded="0" keyframe="1" xtl="1367.60" ytl="778.00" xbr="1486.00" ybr="835.20" z_order="0" />
+    <box frame="146" outside="0" occluded="0" keyframe="1" xtl="1378.40" ytl="773.00" xbr="1492.00" ybr="835.80" z_order="0" />
+    <box frame="148" outside="0" occluded="0" keyframe="1" xtl="1393.52" ytl="766.00" xbr="1500.40" ybr="836.64" z_order="0" />
+    <box frame="149" outside="1" occluded="0" keyframe="1" xtl="1393.52" ytl="766.00" xbr="1500.40" ybr="836.64" z_order="0" />
+  </track>
+  <track id="7" label="skiing" source="manual">
+    <box frame="125" outside="0" occluded="0" keyframe="1" xtl="623.00" ytl="375.40" xbr="699.40" ybr="479.90" z_order="0" />
+    <box frame="126" outside="0" occluded="0" keyframe="1" xtl="644.00" ytl="376.70" xbr="719.80" ybr="484.80" z_order="0" />
+    <box frame="127" outside="0" occluded="0" keyframe="1" xtl="672.60" ytl="378.50" xbr="748.00" ybr="492.20" z_order="0" />
+    <box frame="129" outside="0" occluded="0" keyframe="1" xtl="746.12" ytl="386.12" xbr="821.38" ybr="503.10" z_order="0" />
+    <box frame="131" outside="0" occluded="0" keyframe="1" xtl="823.75" ytl="398.25" xbr="899.25" ybr="506.50" z_order="0" />
+    <box frame="132" outside="0" occluded="0" keyframe="1" xtl="862.98" ytl="407.15" xbr="938.93" ybr="507.88" z_order="0" />
+    <box frame="133" outside="0" occluded="0" keyframe="1" xtl="901.55" ytl="417.33" xbr="978.65" ybr="512.88" z_order="0" />
+    <box frame="134" outside="0" occluded="0" keyframe="1" xtl="939.48" ytl="428.78" xbr="1018.43" ybr="521.50" z_order="0" />
+    <box frame="135" outside="0" occluded="0" keyframe="1" xtl="976.75" ytl="441.50" xbr="1058.25" ybr="533.75" z_order="0" />
+    <box frame="136" outside="0" occluded="0" keyframe="1" xtl="1012.05" ytl="455.95" xbr="1092.95" ybr="548.55" z_order="0" />
+    <box frame="137" outside="0" occluded="0" keyframe="1" xtl="1046.23" ytl="469.65" xbr="1131.08" ybr="573.98" z_order="0" />
+    <box frame="138" outside="0" occluded="0" keyframe="1" xtl="1079.47" ytl="482.45" xbr="1166.62" ybr="593.03" z_order="0" />
+    <box frame="139" outside="0" occluded="0" keyframe="1" xtl="1111.80" ytl="494.35" xbr="1199.60" ybr="605.70" z_order="0" />
+    <box frame="140" outside="0" occluded="0" keyframe="1" xtl="1141.60" ytl="505.95" xbr="1228.20" ybr="617.70" z_order="0" />
+    <box frame="141" outside="0" occluded="0" keyframe="1" xtl="1166.49" ytl="514.89" xbr="1254.87" ybr="628.26" z_order="0" />
+    <box frame="142" outside="0" occluded="0" keyframe="1" xtl="1186.27" ytl="522.37" xbr="1271.00" ybr="625.67" z_order="0" />
+    <box frame="143" outside="0" occluded="0" keyframe="1" xtl="1200.73" ytl="528.53" xbr="1282.60" ybr="626.93" z_order="0" />
+    <box frame="144" outside="0" occluded="0" keyframe="1" xtl="1209.89" ytl="533.39" xbr="1289.67" ybr="632.06" z_order="0" />
+    <box frame="149" outside="0" occluded="0" keyframe="1" xtl="1237.11" ytl="548.11" xbr="1311.33" ybr="648.44" z_order="0" />
+    <box frame="151" outside="0" occluded="0" keyframe="1" xtl="1244.73" ytl="552.23" xbr="1317.40" ybr="653.03" z_order="0" />
+    <box frame="152" outside="1" occluded="0" keyframe="1" xtl="1244.73" ytl="552.23" xbr="1317.40" ybr="653.03" z_order="0" />
+  </track>
+  <track id="8" label="skiing" source="manual">
+    <box frame="144" outside="0" occluded="0" keyframe="1" xtl="1804.75" ytl="665.12" xbr="1824.75" ybr="692.27" z_order="0" />
+    <box frame="151" outside="0" occluded="0" keyframe="1" xtl="1811.00" ytl="661.70" xbr="1831.40" ybr="689.70" z_order="0" />
+    <box frame="160" outside="0" occluded="0" keyframe="1" xtl="1812.80" ytl="661.30" xbr="1832.00" ybr="689.30" z_order="0" />
+    <box frame="164" outside="0" occluded="0" keyframe="1" xtl="1816.60" ytl="662.20" xbr="1833.40" ybr="690.60" z_order="0" />
+    <box frame="170" outside="0" occluded="0" keyframe="1" xtl="1825.20" ytl="666.10" xbr="1842.80" ybr="694.50" z_order="0" />
+    <box frame="176" outside="0" occluded="0" keyframe="1" xtl="1842.40" ytl="668.80" xbr="1858.80" ybr="697.00" z_order="0" />
+    <box frame="189" outside="0" occluded="0" keyframe="1" xtl="1897.60" ytl="668.70" xbr="1913.20" ybr="698.50" z_order="0" />
+    <box frame="191" outside="0" occluded="0" keyframe="1" xtl="1904.20" ytl="666.50" xbr="1917.40" ybr="696.30" z_order="0" />
+    <box frame="193" outside="0" occluded="0" keyframe="1" xtl="1908.40" ytl="664.20" xbr="1918.40" ybr="694.00" z_order="0" />
+    <box frame="194" outside="1" occluded="0" keyframe="1" xtl="1908.40" ytl="664.20" xbr="1918.40" ybr="694.00" z_order="0" />
+  </track>
+  <track id="9" label="skiing" source="manual">
+    <box frame="166" outside="0" occluded="0" keyframe="1" xtl="822.40" ytl="633.20" xbr="939.00" ybr="679.20" z_order="0" />
+    <box frame="167" outside="0" occluded="0" keyframe="1" xtl="799.40" ytl="627.00" xbr="921.60" ybr="672.20" z_order="0" />
+    <box frame="168" outside="0" occluded="0" keyframe="1" xtl="769.40" ytl="617.00" xbr="899.60" ybr="662.60" z_order="0" />
+    <box frame="169" outside="0" occluded="0" keyframe="1" xtl="730.80" ytl="606.30" xbr="873.80" ybr="650.90" z_order="0" />
+    <box frame="171" outside="0" occluded="0" keyframe="1" xtl="668.00" ytl="584.90" xbr="831.80" ybr="623.90" z_order="0" />
+    <box frame="172" outside="0" occluded="0" keyframe="1" xtl="639.00" ytl="573.50" xbr="815.20" ybr="610.10" z_order="0" />
+    <box frame="173" outside="0" occluded="0" keyframe="1" xtl="614.00" ytl="564.10" xbr="801.00" ybr="597.50" z_order="0" />
+    <box frame="174" outside="0" occluded="0" keyframe="1" xtl="593.20" ytl="554.00" xbr="789.00" ybr="585.80" z_order="0" />
+    <box frame="175" outside="0" occluded="0" keyframe="1" xtl="573.80" ytl="545.80" xbr="779.20" ybr="578.00" z_order="0" />
+    <box frame="176" outside="0" occluded="0" keyframe="1" xtl="558.20" ytl="536.60" xbr="771.80" ybr="573.20" z_order="0" />
+    <box frame="177" outside="0" occluded="0" keyframe="1" xtl="546.70" ytl="529.80" xbr="765.90" ybr="570.00" z_order="0" />
+    <box frame="178" outside="0" occluded="0" keyframe="1" xtl="541.10" ytl="525.10" xbr="761.90" ybr="568.50" z_order="0" />
+    <box frame="179" outside="0" occluded="0" keyframe="1" xtl="542.30" ytl="521.50" xbr="759.50" ybr="567.90" z_order="0" />
+    <box frame="180" outside="0" occluded="0" keyframe="1" xtl="549.40" ytl="520.20" xbr="758.80" ybr="568.30" z_order="0" />
+    <box frame="181" outside="0" occluded="0" keyframe="1" xtl="562.80" ytl="521.60" xbr="759.40" ybr="569.90" z_order="0" />
+    <box frame="183" outside="0" occluded="0" keyframe="1" xtl="590.60" ytl="526.60" xbr="765.20" ybr="574.40" z_order="0" />
+    <box frame="184" outside="0" occluded="0" keyframe="1" xtl="605.60" ytl="531.50" xbr="770.20" ybr="581.50" z_order="0" />
+    <box frame="185" outside="0" occluded="0" keyframe="1" xtl="615.50" ytl="537.00" xbr="776.70" ybr="588.70" z_order="0" />
+    <box frame="186" outside="0" occluded="0" keyframe="1" xtl="622.30" ytl="540.10" xbr="784.50" ybr="591.40" z_order="0" />
+    <box frame="188" outside="0" occluded="0" keyframe="1" xtl="635.20" ytl="549.30" xbr="805.00" ybr="602.10" z_order="0" />
+    <box frame="190" outside="0" occluded="0" keyframe="1" xtl="639.80" ytl="557.00" xbr="831.40" ybr="609.20" z_order="0" />
+    <box frame="192" outside="0" occluded="0" keyframe="1" xtl="645.73" ytl="569.80" xbr="864.27" ybr="627.53" z_order="0" />
+    <box frame="193" outside="0" occluded="0" keyframe="1" xtl="653.00" ytl="577.50" xbr="882.60" ybr="637.50" z_order="0" />
+    <box frame="194" outside="0" occluded="0" keyframe="1" xtl="663.20" ytl="586.20" xbr="902.40" ybr="648.40" z_order="0" />
+    <box frame="195" outside="0" occluded="0" keyframe="1" xtl="677.80" ytl="597.60" xbr="922.60" ybr="660.60" z_order="0" />
+    <box frame="196" outside="0" occluded="0" keyframe="1" xtl="696.00" ytl="610.00" xbr="943.60" ybr="674.20" z_order="0" />
+    <box frame="198" outside="0" occluded="0" keyframe="1" xtl="736.80" ytl="639.80" xbr="988.80" ybr="701.80" z_order="0" />
+    <box frame="200" outside="0" occluded="0" keyframe="1" xtl="779.00" ytl="671.30" xbr="1038.00" ybr="729.50" z_order="0" />
+    <box frame="201" outside="0" occluded="0" keyframe="1" xtl="803.40" ytl="688.60" xbr="1064.80" ybr="742.00" z_order="0" />
+    <box frame="203" outside="0" occluded="0" keyframe="1" xtl="858.00" ytl="720.50" xbr="1119.40" ybr="766.70" z_order="0" />
+    <box frame="205" outside="0" occluded="0" keyframe="1" xtl="925.20" ytl="752.30" xbr="1174.40" ybr="788.50" z_order="0" />
+    <box frame="206" outside="0" occluded="0" keyframe="1" xtl="960.00" ytl="765.70" xbr="1200.40" ybr="798.30" z_order="0" />
+    <box frame="207" outside="0" occluded="0" keyframe="1" xtl="996.20" ytl="777.00" xbr="1224.40" ybr="806.60" z_order="0" />
+    <box frame="208" outside="0" occluded="0" keyframe="1" xtl="1037.20" ytl="782.20" xbr="1245.40" ybr="815.60" z_order="0" />
+    <box frame="209" outside="0" occluded="0" keyframe="1" xtl="1078.90" ytl="784.10" xbr="1262.60" ybr="822.70" z_order="0" />
+    <box frame="210" outside="0" occluded="0" keyframe="1" xtl="1113.00" ytl="786.80" xbr="1276.60" ybr="830.60" z_order="0" />
+    <box frame="211" outside="0" occluded="0" keyframe="1" xtl="1145.20" ytl="787.60" xbr="1287.20" ybr="833.40" z_order="0" />
+    <box frame="212" outside="0" occluded="0" keyframe="1" xtl="1174.00" ytl="787.80" xbr="1294.40" ybr="836.80" z_order="0" />
+    <box frame="213" outside="0" occluded="0" keyframe="1" xtl="1193.20" ytl="790.70" xbr="1297.60" ybr="836.70" z_order="0" />
+    <box frame="214" outside="0" occluded="0" keyframe="1" xtl="1199.60" ytl="794.10" xbr="1298.00" ybr="836.90" z_order="0" />
+    <box frame="215" outside="0" occluded="0" keyframe="1" xtl="1207.20" ytl="794.30" xbr="1296.80" ybr="834.90" z_order="0" />
+    <box frame="216" outside="0" occluded="0" keyframe="1" xtl="1209.20" ytl="794.50" xbr="1294.00" ybr="836.30" z_order="0" />
+    <box frame="217" outside="1" occluded="0" keyframe="1" xtl="1209.20" ytl="794.50" xbr="1294.00" ybr="836.30" z_order="0" />
+  </track>
+  <track id="10" label="skiing" source="manual">
+    <box frame="175" outside="0" occluded="0" keyframe="1" xtl="679.48" ytl="384.72" xbr="740.68" ybr="455.64" z_order="0" />
+    <box frame="177" outside="0" occluded="0" keyframe="1" xtl="680.60" ytl="388.73" xbr="742.27" ybr="461.80" z_order="0" />
+    <box frame="188" outside="0" occluded="0" keyframe="1" xtl="689.40" ytl="420.27" xbr="754.73" ybr="510.20" z_order="0" />
+    <box frame="189" outside="0" occluded="0" keyframe="1" xtl="692.84" ytl="422.96" xbr="758.84" ybr="515.12" z_order="0" />
+    <box frame="190" outside="0" occluded="0" keyframe="1" xtl="699.32" ytl="425.38" xbr="765.72" ybr="520.26" z_order="0" />
+    <box frame="193" outside="0" occluded="0" keyframe="1" xtl="733.14" ytl="431.62" xbr="798.58" ybr="534.24" z_order="0" />
+    <box frame="195" outside="0" occluded="0" keyframe="1" xtl="753.12" ytl="437.06" xbr="817.25" ybr="541.81" z_order="0" />
+    <box frame="223" outside="0" occluded="0" keyframe="1" xtl="936.88" ytl="535.94" xbr="1002.75" ybr="651.19" z_order="0" />
+    <box frame="224" outside="0" occluded="0" keyframe="1" xtl="939.12" ytl="537.86" xbr="1006.45" ybr="652.81" z_order="0" />
+    <box frame="225" outside="0" occluded="0" keyframe="1" xtl="937.26" ytl="538.38" xbr="1004.62" ybr="651.96" z_order="0" />
+    <box frame="226" outside="0" occluded="0" keyframe="1" xtl="931.19" ytl="537.39" xbr="999.58" ybr="649.32" z_order="0" />
+    <box frame="227" outside="0" occluded="0" keyframe="1" xtl="921.70" ytl="535.77" xbr="991.03" ybr="643.90" z_order="0" />
+    <box frame="229" outside="0" occluded="0" keyframe="1" xtl="896.80" ytl="532.20" xbr="966.40" ybr="627.00" z_order="0" />
+    <box frame="231" outside="0" occluded="0" keyframe="1" xtl="881.30" ytl="531.80" xbr="951.50" ybr="614.00" z_order="0" />
+    <box frame="232" outside="1" occluded="0" keyframe="1" xtl="881.30" ytl="531.80" xbr="951.50" ybr="614.00" z_order="0" />
+  </track>
+  <track id="11" label="skiing" source="manual">
+    <box frame="225" outside="0" occluded="0" keyframe="1" xtl="922.00" ytl="749.60" xbr="1044.60" ybr="802.60" z_order="0" />
+    <box frame="226" outside="0" occluded="0" keyframe="1" xtl="899.60" ytl="745.60" xbr="1031.80" ybr="796.40" z_order="0" />
+    <box frame="227" outside="0" occluded="0" keyframe="1" xtl="871.80" ytl="740.20" xbr="1016.20" ybr="787.60" z_order="0" />
+    <box frame="228" outside="0" occluded="0" keyframe="1" xtl="840.80" ytl="732.40" xbr="998.60" ybr="776.40" z_order="0" />
+    <box frame="230" outside="0" occluded="0" keyframe="1" xtl="790.40" ytl="716.70" xbr="973.20" ybr="753.90" z_order="0" />
+    <box frame="231" outside="0" occluded="0" keyframe="1" xtl="770.10" ytl="708.10" xbr="964.70" ybr="744.10" z_order="0" />
+    <box frame="232" outside="0" occluded="0" keyframe="1" xtl="754.00" ytl="699.70" xbr="958.00" ybr="736.30" z_order="0" />
+    <box frame="233" outside="0" occluded="0" keyframe="1" xtl="745.70" ytl="693.80" xbr="952.50" ybr="730.60" z_order="0" />
+    <box frame="234" outside="0" occluded="0" keyframe="1" xtl="743.50" ytl="690.30" xbr="948.10" ybr="727.50" z_order="0" />
+    <box frame="235" outside="0" occluded="0" keyframe="1" xtl="744.40" ytl="687.80" xbr="944.20" ybr="725.60" z_order="0" />
+    <box frame="237" outside="0" occluded="0" keyframe="1" xtl="750.00" ytl="688.60" xbr="938.80" ybr="724.00" z_order="0" />
+    <box frame="239" outside="0" occluded="0" keyframe="1" xtl="744.50" ytl="688.40" xbr="938.50" ybr="727.80" z_order="0" />
+    <box frame="240" outside="0" occluded="0" keyframe="1" xtl="741.60" ytl="688.70" xbr="940.80" ybr="730.30" z_order="0" />
+    <box frame="241" outside="0" occluded="0" keyframe="1" xtl="743.80" ytl="689.50" xbr="944.60" ybr="732.90" z_order="0" />
+    <box frame="243" outside="0" occluded="0" keyframe="1" xtl="755.60" ytl="694.20" xbr="956.20" ybr="739.40" z_order="0" />
+    <box frame="244" outside="0" occluded="0" keyframe="1" xtl="767.00" ytl="697.90" xbr="964.40" ybr="750.30" z_order="0" />
+    <box frame="245" outside="0" occluded="0" keyframe="1" xtl="774.40" ytl="702.90" xbr="973.40" ybr="758.10" z_order="0" />
+    <box frame="247" outside="0" occluded="0" keyframe="1" xtl="789.80" ytl="713.10" xbr="996.00" ybr="770.30" z_order="0" />
+    <box frame="248" outside="0" occluded="0" keyframe="1" xtl="796.80" ytl="718.50" xbr="1006.40" ybr="774.50" z_order="0" />
+    <box frame="249" outside="0" occluded="0" keyframe="1" xtl="798.00" ytl="721.80" xbr="1014.60" ybr="773.00" z_order="0" />
+  </track>
+  <track id="12" label="skiing" source="manual">
+    <box frame="225" outside="0" occluded="0" keyframe="1" xtl="1905.20" ytl="596.10" xbr="1918.40" ybr="624.10" z_order="0" />
+    <box frame="228" outside="0" occluded="0" keyframe="1" xtl="1902.20" ytl="590.40" xbr="1917.80" ybr="619.80" z_order="0" />
+    <box frame="236" outside="0" occluded="0" keyframe="1" xtl="1893.80" ytl="573.40" xbr="1909.80" ybr="603.00" z_order="0" />
+    <box frame="243" outside="0" occluded="0" keyframe="1" xtl="1886.80" ytl="557.40" xbr="1902.00" ybr="584.60" z_order="0" />
+    <box frame="249" outside="0" occluded="0" keyframe="1" xtl="1877.20" ytl="543.55" xbr="1893.20" ybr="574.65" z_order="0" />
+  </track>
+</annotations>
