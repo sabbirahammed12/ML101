@@ -1,0 +1,207 @@
+2026-12-04 16:20:52,459 Ultralytics 8.4.226 🚀 Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060, 8188MiB)
+2026-12-04 16:20:52,541 [34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=5, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=D:\VIDEO TRAIN MODEL\datasets\CUSTOM\yolo\data.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=50, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=D:\VIDEO TRAIN MODEL\pretrained_weights\yolov8s.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=CUSTOM_yolov8s_640_7c3d27, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=15, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=D:\VIDEO TRAIN MODEL\trained_models\yolov8, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=D:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=True, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+2026-12-04 16:20:53,862 Overriding class names with single class.
+2026-12-04 16:20:53,862 Overriding model.yaml nc=80 with nc=1
+2026-12-04 16:20:53,863 
+                   from  n    params  module                                       arguments                     
+2026-12-04 16:20:53,864   0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+2026-12-04 16:20:53,864   1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+2026-12-04 16:20:53,865   2                  -1  1     29056  ultralytics.nn.modules.block.C2f             [64, 64, 1, True]             
+2026-12-04 16:20:53,866   3                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+2026-12-04 16:20:53,868   4                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+2026-12-04 16:20:53,869   5                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+2026-12-04 16:20:53,873   6                  -1  2    788480  ultralytics.nn.modules.block.C2f             [256, 256, 2, True]           
+2026-12-04 16:20:53,877   7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+2026-12-04 16:20:53,883   8                  -1  1   1838080  ultralytics.nn.modules.block.C2f             [512, 512, 1, True]           
+2026-12-04 16:20:53,886   9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]                 
+2026-12-04 16:20:53,886  10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+2026-12-04 16:20:53,887  11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:20:53,890  12                  -1  1    591360  ultralytics.nn.modules.block.C2f             [768, 256, 1]                 
+2026-12-04 16:20:53,891  13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+2026-12-04 16:20:53,891  14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:20:53,892  15                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+2026-12-04 16:20:53,893  16                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+2026-12-04 16:20:53,894  17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:20:53,896  18                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+2026-12-04 16:20:53,899  19                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+2026-12-04 16:20:53,899  20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:20:53,906  21                  -1  1   1969152  ultralytics.nn.modules.block.C2f             [768, 512, 1]                 
+2026-12-04 16:20:53,916  22        [15, 18, 21]  1   2116435  ultralytics.nn.modules.head.Detect           [1, 16, None, [128, 256, 512]]
+2026-12-04 16:20:54,039 Model summary: 129 layers, 11,135,987 parameters, 11,135,971 gradients, 28.6 GFLOPs
+2026-12-04 16:20:54,040 
+2026-12-04 16:20:54,054 Transferred 349/355 items from pretrained weights
+2026-12-04 16:20:54,078 Freezing layer 'model.22.dfl.conv.weight'
+2026-12-04 16:20:54,079 [34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+2026-12-04 16:20:54,353 [34m[1mAMP: [0mchecks passed ✅
+2026-12-04 16:20:54,359 [34m[1mtrain: [0mFast image access ✅ (ping: 0.1±0.0 ms, read: 353.0±265.0 MB/s, size: 171.9 KB)
+2026-12-04 16:20:54,384 [34m[1mval: [0mFast image access ✅ (ping: 0.1±0.1 ms, read: 495.9±372.8 MB/s, size: 179.4 KB)
+2026-12-04 16:20:54,398 [34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+2026-12-04 16:20:54,400 [34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 57 weight(decay=0.0), 64 weight(decay=0.0005), 63 bias(decay=0.0)
+2026-12-04 16:20:54,642 Plotting labels to D:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27\labels.jpg... 
+2026-12-04 16:20:54,959 Using 349 train, 187 val images for fraction=1.0 at imgsz=640
+Using 0 dataloader workers
+Logging results to [1mD:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27[0m
+Starting training for 50 epochs...
+2026-12-04 16:20:55,217 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:02,785                    all        187        199          1      0.683       0.77      0.579
+2026-12-04 16:21:03,255 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:09,968                    all        187        199       0.97      0.829      0.855      0.694
+2026-12-04 16:21:10,438 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:18,106                    all        187        199      0.022      0.422     0.0213     0.0084
+2026-12-04 16:21:18,592 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:25,621                    all        187        199      0.689      0.643      0.629      0.347
+2026-12-04 16:21:26,014 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:33,105                    all        187        199     0.0037      0.377    0.00148   0.000669
+2026-12-04 16:21:33,493 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:40,305                    all        187        199      0.516      0.281      0.295      0.127
+2026-12-04 16:21:40,679 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:47,500                    all        187        199      0.996      0.844      0.868      0.716
+2026-12-04 16:21:47,952 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:21:54,978                    all        187        199      0.976      0.869      0.869      0.692
+2026-12-04 16:21:55,368 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:02,613                    all        187        199      0.989      0.874       0.88      0.691
+2026-12-04 16:22:02,982 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:09,761                    all        187        199      0.971      0.869      0.869      0.695
+2026-12-04 16:22:10,124 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:16,918                    all        187        199      0.978      0.869       0.87      0.742
+2026-12-04 16:22:17,348 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:24,097                    all        187        199      0.983      0.879      0.876       0.75
+2026-12-04 16:22:24,522 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:31,478                    all        187        199      0.994      0.874      0.881      0.744
+2026-12-04 16:22:31,869 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:38,902                    all        187        199      0.982      0.879       0.88      0.766
+2026-12-04 16:22:39,334 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:46,335                    all        187        199      0.981      0.869       0.87      0.755
+2026-12-04 16:22:46,720 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:22:53,790                    all        187        199      0.983      0.879      0.872       0.76
+2026-12-04 16:22:54,180 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:01,216                    all        187        199      0.994      0.879      0.875       0.76
+2026-12-04 16:23:01,589 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:08,313                    all        187        199      0.994      0.868      0.888      0.742
+2026-12-04 16:23:08,679 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:15,410                    all        187        199      0.994      0.867      0.884      0.751
+2026-12-04 16:23:15,782 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:22,633                    all        187        199      0.991      0.869      0.887      0.765
+2026-12-04 16:23:22,999 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:29,757                    all        187        199      0.988      0.879      0.901      0.773
+2026-12-04 16:23:30,216 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:37,186                    all        187        199      0.988      0.879      0.888      0.751
+2026-12-04 16:23:37,571 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:44,411                    all        187        199      0.988      0.884      0.904      0.756
+2026-12-04 16:23:44,796 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:51,677                    all        187        199      0.994      0.896      0.909       0.78
+2026-12-04 16:23:52,157 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:23:59,049                    all        187        199      0.989      0.891      0.894      0.766
+2026-12-04 16:23:59,438 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:06,334                    all        187        199      0.993      0.869      0.879      0.775
+2026-12-04 16:24:06,885 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:13,512                    all        187        199      0.994      0.874      0.881      0.784
+2026-12-04 16:24:13,925 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:20,362                    all        187        199      0.989      0.883      0.885      0.777
+2026-12-04 16:24:20,716 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:27,135                    all        187        199          1      0.879      0.891      0.785
+2026-12-04 16:24:27,544 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:34,036                    all        187        199          1      0.884      0.896      0.793
+2026-12-04 16:24:34,456 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:40,910                    all        187        199      0.993      0.879       0.88      0.791
+2026-12-04 16:24:41,264 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:47,715                    all        187        199      0.994      0.869      0.893      0.793
+2026-12-04 16:24:48,110 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:24:54,933                    all        187        199      0.982      0.874      0.909      0.804
+2026-12-04 16:24:55,395 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:02,306                    all        187        199      0.988      0.869      0.902        0.8
+2026-12-04 16:25:02,721 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:09,475                    all        187        199      0.991      0.874      0.903      0.792
+2026-12-04 16:25:09,860 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:16,747                    all        187        199      0.993      0.864      0.898      0.792
+2026-12-04 16:25:17,145 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:23,796                    all        187        199      0.983      0.878      0.892      0.788
+2026-12-04 16:25:24,148 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:30,720                    all        187        199      0.977      0.873      0.902      0.798
+2026-12-04 16:25:31,098 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:37,931                    all        187        199          1      0.864      0.899        0.8
+2026-12-04 16:25:38,315 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:45,189                    all        187        199      0.994       0.86      0.901      0.798
+2026-12-04 16:25:45,553 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:52,253                    all        187        199      0.986      0.869      0.889      0.792
+2026-12-04 16:25:52,616 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:25:59,422                    all        187        199       0.98      0.869       0.88      0.782
+2026-12-04 16:25:59,823 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:06,386                    all        187        199      0.983      0.883      0.884      0.797
+2026-12-04 16:26:06,777 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:13,899                    all        187        199      0.979      0.874      0.895       0.81
+2026-12-04 16:26:14,566 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:21,326                    all        187        199      0.994      0.873      0.904      0.816
+2026-12-04 16:26:21,773 Closing dataloader mosaic
+2026-12-04 16:26:21,774 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:28,275                    all        187        199      0.994      0.874      0.895      0.797
+2026-12-04 16:26:28,637 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:34,806                    all        187        199          1      0.868       0.89      0.798
+2026-12-04 16:26:35,173 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:41,347                    all        187        199      0.992      0.869      0.892      0.803
+2026-12-04 16:26:41,705 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:47,864                    all        187        199          1      0.868      0.892      0.799
+2026-12-04 16:26:48,240 
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+2026-12-04 16:26:54,460                    all        187        199          1      0.869      0.892      0.798
+2026-12-04 16:26:54,812 
+50 epochs completed in 0.100 hours.
+2026-12-04 16:26:54,890 Optimizer stripped from D:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27\weights\last.pt, 22.5MB
+2026-12-04 16:26:54,961 Optimizer stripped from D:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27\weights\best.pt, 22.5MB
+2026-12-04 16:26:54,962 
+Validating D:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27\weights\best.pt...
+2026-12-04 16:26:54,978 Ultralytics 8.4.226 🚀 Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060, 8188MiB)
+2026-12-04 16:26:55,069 Model summary (fused): 72 layers, 11,125,971 parameters, 0 gradients, 28.4 GFLOPs
+2026-12-04 16:26:56,899                    all        187        199      0.994      0.874      0.904      0.816
+2026-12-04 16:26:56,899 Speed: 0.1ms preprocess, 1.8ms inference, 0.0ms loss, 0.4ms postprocess per image
+2026-12-04 16:26:56,900 Results saved to [1mD:\VIDEO TRAIN MODEL\trained_models\yolov8\CUSTOM_yolov8s_640_7c3d27[0m
+2026-12-04 16:26:57,449 complete: 50 epochs, 365.3 s

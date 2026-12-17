@@ -1,0 +1,114 @@
+2026-12-04 16:33:01,193 Ultralytics 8.4.226 🚀 Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060, 8188MiB)
+2026-12-04 16:33:01,196 [34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=4, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=5, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=D:\VIDEO TRAIN MODEL\datasets\CUSTOM\yolo\data.yaml, degrees=0.0, deterministic=False, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=50, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.0001, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=D:\VIDEO TRAIN MODEL\pretrained_weights\rtdetr-l.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=CUSTOM_rtdetr-l_640_758f6b, nbs=64, nms=None, opset=None, optimize=False, optimizer=AdamW, overlap_mask=True, patience=15, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=D:\VIDEO TRAIN MODEL\trained_models\rtdetr, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=D:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=True, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+2026-12-04 16:33:01,198 Overriding class names with single class.
+2026-12-04 16:33:01,198 Overriding model.yaml nc=80 with nc=1
+2026-12-04 16:33:01,199 WARNING no model scale passed. Assuming scale='l'.
+2026-12-04 16:33:01,199 
+                   from  n    params  module                                       arguments                     
+2026-12-04 16:33:01,200   0                  -1  1     25248  ultralytics.nn.modules.block.HGStem          [3, 32, 48]                   
+2026-12-04 16:33:01,202   1                  -1  6    155072  ultralytics.nn.modules.block.HGBlock         [48, 48, 128, 3, 6]           
+2026-12-04 16:33:01,203   2                  -1  1      1408  ultralytics.nn.modules.conv.DWConv           [128, 128, 3, 2, 1, False]    
+2026-12-04 16:33:01,206   3                  -1  6    839296  ultralytics.nn.modules.block.HGBlock         [128, 96, 512, 3, 6]          
+2026-12-04 16:33:01,207   4                  -1  1      5632  ultralytics.nn.modules.conv.DWConv           [512, 512, 3, 2, 1, False]    
+2026-12-04 16:33:01,214   5                  -1  6   1695360  ultralytics.nn.modules.block.HGBlock         [512, 192, 1024, 5, 6, True, False]
+2026-12-04 16:33:01,222   6                  -1  6   2055808  ultralytics.nn.modules.block.HGBlock         [1024, 192, 1024, 5, 6, True, True]
+2026-12-04 16:33:01,230   7                  -1  6   2055808  ultralytics.nn.modules.block.HGBlock         [1024, 192, 1024, 5, 6, True, True]
+2026-12-04 16:33:01,230   8                  -1  1     11264  ultralytics.nn.modules.conv.DWConv           [1024, 1024, 3, 2, 1, False]  
+2026-12-04 16:33:01,251   9                  -1  6   6708480  ultralytics.nn.modules.block.HGBlock         [1024, 384, 2048, 5, 6, True, False]
+2026-12-04 16:33:01,253  10                  -1  1    524800  ultralytics.nn.modules.conv.Conv             [2048, 256, 1, 1, None, 1, 1, False]
+2026-12-04 16:33:01,256  11                  -1  1    789760  ultralytics.nn.modules.transformer.AIFI      [256, 1024, 8]                
+2026-12-04 16:33:01,257  12                  -1  1     66048  ultralytics.nn.modules.conv.Conv             [256, 256, 1, 1]              
+2026-12-04 16:33:01,257  13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+2026-12-04 16:33:01,259  14                   7  1    262656  ultralytics.nn.modules.conv.Conv             [1024, 256, 1, 1, None, 1, 1, False]
+2026-12-04 16:33:01,259  15            [-2, -1]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:33:01,269  16                  -1  3   2232320  ultralytics.nn.modules.block.RepC3           [512, 256, 3]                 
+2026-12-04 16:33:01,270  17                  -1  1     66048  ultralytics.nn.modules.conv.Conv             [256, 256, 1, 1]              
+2026-12-04 16:33:01,270  18                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+2026-12-04 16:33:01,271  19                   3  1    131584  ultralytics.nn.modules.conv.Conv             [512, 256, 1, 1, None, 1, 1, False]
+2026-12-04 16:33:01,272  20            [-2, -1]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:33:01,279  21                  -1  3   2232320  ultralytics.nn.modules.block.RepC3           [512, 256, 3]                 
+2026-12-04 16:33:01,282  22                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+2026-12-04 16:33:01,282  23            [-1, 17]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:33:01,290  24                  -1  3   2232320  ultralytics.nn.modules.block.RepC3           [512, 256, 3]                 
+2026-12-04 16:33:01,292  25                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+2026-12-04 16:33:01,292  26            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+2026-12-04 16:33:01,300  27                  -1  3   2232320  ultralytics.nn.modules.block.RepC3           [512, 256, 3]                 
+2026-12-04 16:33:01,324  28        [21, 24, 27]  1   7303907  ultralytics.nn.modules.head.RTDETRDecoder    [1, [256, 256, 256]]          
+2026-12-04 16:33:02,056 rt-detr-l summary: 470 layers, 32,808,131 parameters, 32,808,131 gradients, 109.9 GFLOPs
+2026-12-04 16:33:02,057 
+2026-12-04 16:33:02,094 Transferred 926/941 items from pretrained weights
+2026-12-04 16:33:02,147 [34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+2026-12-04 16:33:02,332 [34m[1mAMP: [0mchecks passed ✅
+2026-12-04 16:33:02,336 [34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1367.8±1009.2 MB/s, size: 171.9 KB)
+2026-12-04 16:33:02,354 [34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1802.7±1163.9 MB/s, size: 179.4 KB)
+2026-12-04 16:33:02,367 [34m[1moptimizer:[0m AdamW(lr=0.0001, momentum=0.937) with parameter groups 143 weight(decay=0.0), 206 weight(decay=0.0005), 226 bias(decay=0.0)
+2026-12-04 16:33:02,423 Plotting labels to D:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b\labels.jpg... 
+2026-12-04 16:33:02,719 Using 349 train, 187 val images for fraction=1.0 at imgsz=640
+Using 0 dataloader workers
+Logging results to [1mD:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b[0m
+Starting training for 50 epochs...
+2026-12-04 16:33:02,895 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:33:29,496                    all        187        199    0.00294      0.829     0.0272       0.01
+2026-12-04 16:33:32,090 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:33:57,255                    all        187        199    0.00319      0.899      0.111      0.076
+2026-12-04 16:33:58,596 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:34:23,698                    all        187        199    0.00483       0.91     0.0712     0.0509
+2026-12-04 16:34:24,788 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:34:49,952                    all        187        199     0.0118      0.905     0.0682     0.0491
+2026-12-04 16:34:51,104 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:35:16,945                    all        187        199     0.0125      0.894     0.0678     0.0486
+2026-12-04 16:35:18,021 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:35:43,859                    all        187        199     0.0141      0.884     0.0582     0.0435
+2026-12-04 16:35:44,980 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:36:10,341                    all        187        199     0.0146      0.889     0.0477     0.0341
+2026-12-04 16:36:11,468 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:36:37,266                    all        187        199     0.0156      0.884     0.0574     0.0453
+2026-12-04 16:36:38,386 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:37:04,525                    all        187        199     0.0179      0.879     0.0643     0.0448
+2026-12-04 16:37:05,606 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:37:30,900                    all        187        199     0.0198      0.884     0.0598      0.056
+2026-12-04 16:37:32,010 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:37:58,091                    all        187        199     0.0215      0.884     0.0496     0.0345
+2026-12-04 16:37:59,174 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:38:25,005                    all        187        199     0.0213      0.884     0.0484     0.0372
+2026-12-04 16:38:26,083 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:38:53,047                    all        187        199     0.0227      0.884     0.0526     0.0421
+2026-12-04 16:38:54,319 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:39:19,622                    all        187        199     0.0244      0.889     0.0467      0.035
+2026-12-04 16:39:20,728 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:39:46,549                    all        187        199     0.0242      0.889     0.0442     0.0329
+2026-12-04 16:39:47,644 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:40:13,141                    all        187        199     0.0224      0.889     0.0441     0.0337
+2026-12-04 16:40:14,269 
+      Epoch    GPU_mem  giou_loss   cls_loss    l1_loss  Instances       Size
+2026-12-04 16:40:40,576                    all        187        199     0.0245      0.884     0.0452     0.0333
+2026-12-04 16:40:40,578 [34m[1mEarlyStopping: [0mTraining stopped early as no improvement observed in last 15 epochs. Best results observed at epoch 2, best model saved as best.pt.
+To update EarlyStopping(patience=15) pass a new patience value, i.e. `patience=300` or use `patience=0` to disable EarlyStopping.
+2026-12-04 16:40:41,776 
+17 epochs completed in 0.128 hours.
+2026-12-04 16:40:42,003 Optimizer stripped from D:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b\weights\last.pt, 66.2MB
+2026-12-04 16:40:42,233 Optimizer stripped from D:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b\weights\best.pt, 66.2MB
+2026-12-04 16:40:42,235 
+Validating D:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b\weights\best.pt...
+2026-12-04 16:40:42,235 Ultralytics 8.4.226 🚀 Python-3.11.9 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4060, 8188MiB)
+2026-12-04 16:40:42,710 rt-detr-l summary (fused): 315 layers, 31,985,795 parameters, 0 gradients, 105.3 GFLOPs
+2026-12-04 16:40:46,568                    all        187        199    0.00319      0.899      0.113     0.0773
+2026-12-04 16:40:46,568 Speed: 0.3ms preprocess, 10.5ms inference, 0.0ms loss, 0.2ms postprocess per image
+2026-12-04 16:40:46,569 Results saved to [1mD:\VIDEO TRAIN MODEL\trained_models\rtdetr\CUSTOM_rtdetr-l_640_758f6b[0m
+2026-12-04 16:40:47,183 complete: 17 epochs, 469.4 s

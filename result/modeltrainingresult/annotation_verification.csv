@@ -1,0 +1,10 @@
+split,sequence,frames,has_gt,missing_sample_images,boxes,ignored_boxes,ids,frames_with_boxes,nonpositive_size,fully_outside,partially_outside,duplicate_frame_id,frames_beyond_length,id_gap_frames,mean_visibility,status
+train,bolt-detection,382,True,0,169,0,3,169,0,0,0,0,0,0,1.0,OK
+train,bottle-detection,504,True,0,1392,0,4,504,0,0,0,0,0,0,1.0,OK
+train,car-detection,159,True,0,50,0,1,50,0,0,0,0,0,0,1.0,OK
+validation,bolt-detection,68,True,0,31,0,1,31,0,0,0,0,0,0,1.0,OK
+validation,bottle-detection,90,True,0,162,0,3,90,0,0,0,0,0,0,1.0,OK
+validation,car-detection,29,True,0,6,0,1,6,0,0,0,0,0,0,1.0,OK
+test,bolt-detection,451,True,0,190,0,3,190,0,0,0,0,0,0,1.0,OK
+test,bottle-detection,595,True,0,1413,0,4,595,0,0,0,0,0,0,1.0,OK
+test,car-detection,189,True,0,124,0,3,84,0,0,0,0,0,0,1.0,OK
