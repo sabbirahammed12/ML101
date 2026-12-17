@@ -1,0 +1,8 @@
+id,name,also_looks_like,found_by,first_seen_s,last_seen_s,seconds_visible,distance_px,net_displacement_px,avg_speed_px_per_s,avg_speed_while_moving_px_per_s,top_speed_px_per_s,seconds_moving,direction,start_x_px,start_y_px,end_x_px,end_y_px,mean_confidence,frames_tracked
+1,person,,general model,1.75,6.33,4.67,531.28,487.746,113.846,125.007,147.855,4.25,right,274.215,347.585,726.878,165.947,0.889,56
+2,person,,general model,15.08,20.17,5.17,387.34,259.109,74.969,81.545,111.823,4.75,up-left,219.895,374.856,25.067,204.036,0.906,62
+3,person,,general model,15.08,20.83,5.83,541.845,485.275,92.888,100.033,148.343,5.42,up-left,468.62,383.285,34.911,165.597,0.859,70
+4,person,,general model,28.17,33.67,5.58,515.188,255.392,92.272,101.348,191.817,5.08,up-left,164.164,402.328,31.281,184.228,0.901,66
+5,person,,general model,28.5,34.33,5.92,512.44,396.98,86.61,93.171,127.249,5.5,up-right,410.821,404.774,729.575,168.152,0.846,71
+6,person,,general model,28.92,33.5,4.67,392.052,243.698,84.011,98.013,132.393,4.0,up-right,565.402,383.103,719.953,194.681,0.883,53
+7,person,,general model,43.67,46.75,3.17,489.197,405.662,154.483,183.449,229.482,2.67,left,400.366,333.901,23.074,184.864,0.862,37
